@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.zanoshky.steward"><b>Google Play</b></a> ·
-  <a href="https://steward.zanoski.com"><b>steward.zanoski.com</b></a> ·
+  <a href="https://zanoshky.github.io/steward-app/privacy.html"><b>Privacy</b></a> ·
   <a href="https://zanoshky.github.io/steward-app/"><b>User guide</b></a> ·
   <a href="https://github.com/Zanoshky/steward-app/issues/new/choose"><b>Report a bug</b></a>
 </p>

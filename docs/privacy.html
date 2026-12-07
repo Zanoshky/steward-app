@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy policy · Steward user guide</title>
+<meta name="description" content="What Steward keeps on your phone, what it sends to its server to watch your flights, who helps run it and how long anything is kept.">
+<meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Privacy policy · Steward user guide">
+<meta property="og:description" content="What Steward keeps on your phone, what it sends to its server to watch your flights, who helps run it and how long anything is kept.">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/jetbrains-mono-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-regular.woff2" as="font" type="font/woff2" crossorigin>
+<style>:root {
+color-scheme: light dark;
+--zs-fill: #004cc0;
+--zs-on-fill: #ffffff;
+--zs-glow: #0068ff;
+--zs-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+--zs-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+--zs-fs: 1;
+--zs-type-screen-title: calc(27px * var(--zs-fs));
+--zs-type-app-bar-title: calc(22px * var(--zs-fs));
+--zs-type-pro-headline: calc(22px * var(--zs-fs));
+--zs-type-sheet-title: calc(18px * var(--zs-fs));
+--zs-type-sheet-title-big: calc(22px * var(--zs-fs));
+--zs-type-section-label: calc(13px * var(--zs-fs));
+--zs-type-panel-value: calc(19px * var(--zs-fs));
+--zs-type-number: calc(20px * var(--zs-fs));
+--zs-type-version: calc(17px * var(--zs-fs));
+--zs-type-body: calc(15px * var(--zs-fs));
+--zs-type-key: calc(15px * var(--zs-fs));
+--zs-type-key-main: calc(16px * var(--zs-fs));
+--zs-type-header-key: calc(13px * var(--zs-fs));
+--zs-type-item-name: calc(15px * var(--zs-fs));
+--zs-type-feature-name: calc(15px * var(--zs-fs));
+--zs-type-pitch: calc(14.5px * var(--zs-fs));
+--zs-type-hint: calc(14px * var(--zs-fs));
+--zs-type-small: calc(13.5px * var(--zs-fs));
+--zs-type-feature-line: calc(13px * var(--zs-fs));
+--zs-type-nav-label: calc(12.5px * var(--zs-fs));
+--zs-type-chip: calc(12.5px * var(--zs-fs));
+--zs-type-meta: calc(12.5px * var(--zs-fs));
+--zs-type-axis: calc(12px * var(--zs-fs));
+--zs-r-plate: 16px;
+--zs-r-key: 14px;
+--zs-r-key-focus-inner: 10px;
+--zs-r-header-key: 12px;
+--zs-r-icon-button: 12px;
+--zs-r-row: 12px;
+--zs-r-note: 12px;
+--zs-r-theme-tile: 14px;
+--zs-r-tile-preview: 9px;
+--zs-r-feature-tile: 10px;
+--zs-r-list-icon: 10px;
+--zs-r-sheet-top: 24px;
+--zs-r-grab: 4px;
+--zs-r-pill: 999px;
+--zs-r-chip: 999px;
+--zs-r-switch: 999px;
+--zs-key-h: 52px;
+--zs-header-key-h: 48px;
+--zs-touch: 48px;
+--zs-row-h: 52px;
+--zs-item-h: 56px;
+--zs-nav-item-h: 56px;
+--zs-pill-w: 60px;
+--zs-pill-h: 32px;
+--zs-pro-row-h: 60px;
+--zs-content-max: 1100px;
+--zs-press-ms: 70ms;
+--zs-release-ms: 140ms;
+--zs-look-ms: 250ms;
+--zs-pill-ms: 200ms;
+--zs-s0: 2px;
+--zs-s1: 4px;
+--zs-s2: 6px;
+--zs-s3: 8px;
+--zs-s4: 10px;
+--zs-s5: 12px;
+--zs-s6: 14px;
+--zs-s7: 16px;
+--zs-s8: 18px;
+--zs-s9: 22px;
+--zs-s10: 26px;
+--zs-s11: 28px;
+--zs-s12: 32px;
+--zs-s13: 48px;
+--zs-ground: #f6f7f9;
+--zs-plate: #ffffff;
+--zs-well: #eceef2;
+--zs-line: #dfe2e8;
+--zs-edge: #7b808c;
+--zs-bevel: #ffffff;
+--zs-text: #121418;
+--zs-soft: #3d414a;
+--zs-blue: #0a45ad;
+--zs-on-blue: #ffffff;
+--zs-ok: #0a5530;
+--zs-warn: #5c3a00;
+--zs-bad: #931313;
+--zs-scrim: rgba(18,20,24,.38);
+--zs-chosen: #e8f0ff;
+--zs-on-chosen: #0a3f9e;
+--zs-risky-fill: #fde8e7;
+--zs-risky-text: #8a1010;
+--zs-risky-line: #d42a20;
+--zs-live-dot: #1a7f4b;
+}
+@media (prefers-color-scheme: dark) {
+:root:not([data-look]), :root[data-look="auto"] {
+--zs-ground: #000000;
+--zs-plate: #0d0d10;
+--zs-well: #16171b;
+--zs-line: #24252b;
+--zs-edge: #646771;
+--zs-bevel: #34363e;
+--zs-text: #ffffff;
+--zs-soft: #b6b8c0;
+--zs-blue: #7aaeff;
+--zs-on-blue: #04132e;
+--zs-ok: #6fdc9b;
+--zs-warn: #f2c06b;
+--zs-bad: #ff9d97;
+--zs-scrim: rgba(0,0,0,.6);
+--zs-chosen: #0a2350;
+--zs-on-chosen: #ffffff;
+--zs-risky-fill: #2a0d10;
+--zs-risky-text: #ffb4ae;
+--zs-risky-line: #ff5a4f;
+--zs-live-dot: #3ecf8e;
+}
+}
+:root[data-look="light"] {
+color-scheme: light;
+--zs-ground: #f6f7f9;
+--zs-plate: #ffffff;
+--zs-well: #eceef2;
+--zs-line: #dfe2e8;
+--zs-edge: #7b808c;
+--zs-bevel: #ffffff;
+--zs-text: #121418;
+--zs-soft: #3d414a;
+--zs-blue: #0a45ad;
+--zs-on-blue: #ffffff;
+--zs-ok: #0a5530;
+--zs-warn: #5c3a00;
+--zs-bad: #931313;
+--zs-scrim: rgba(18,20,24,.38);
+--zs-chosen: #e8f0ff;
+--zs-on-chosen: #0a3f9e;
+--zs-risky-fill: #fde8e7;
+--zs-risky-text: #8a1010;
+--zs-risky-line: #d42a20;
+--zs-live-dot: #1a7f4b;
+}
+:root[data-look="dark"] {
+color-scheme: dark;
+--zs-ground: #111215;
+--zs-plate: #18191d;
+--zs-well: #1f2126;
+--zs-line: #2a2c33;
+--zs-edge: #6c707b;
+--zs-bevel: #3a3d46;
+--zs-text: #eceef2;
+--zs-soft: #b5b8c1;
+--zs-blue: #86b6ff;
+--zs-on-blue: #04132e;
+--zs-ok: #6fdc9b;
+--zs-warn: #f2c06b;
+--zs-bad: #ff9d97;
+--zs-scrim: rgba(0,0,0,.55);
+--zs-chosen: #0a2350;
+--zs-on-chosen: #ffffff;
+--zs-risky-fill: #2a0d10;
+--zs-risky-text: #ffb4ae;
+--zs-risky-line: #ff5a4f;
+--zs-live-dot: #3ecf8e;
+}
+:root[data-look="black"] {
+color-scheme: dark;
+--zs-ground: #000000;
+--zs-plate: #0d0d10;
+--zs-well: #16171b;
+--zs-line: #24252b;
+--zs-edge: #646771;
+--zs-bevel: #34363e;
+--zs-text: #ffffff;
+--zs-soft: #b6b8c0;
+--zs-blue: #7aaeff;
+--zs-on-blue: #04132e;
+--zs-ok: #6fdc9b;
+--zs-warn: #f2c06b;
+--zs-bad: #ff9d97;
+--zs-scrim: rgba(0,0,0,.6);
+--zs-chosen: #0a2350;
+--zs-on-chosen: #ffffff;
+--zs-risky-fill: #2a0d10;
+--zs-risky-text: #ffb4ae;
+--zs-risky-line: #ff5a4f;
+--zs-live-dot: #3ecf8e;
+}
+@media (prefers-reduced-motion: reduce) { :root { --zs-press-ms: 0ms; --zs-release-ms: 0ms; --zs-look-ms: 0ms; --zs-pill-ms: 0ms; } }
+@font-face { font-family: Inter; src: url(fonts/inter-regular.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Inter; src: url(fonts/inter-semibold.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "JetBrains Mono"; src: url(fonts/jetbrains-mono-bold.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+* { box-sizing: border-box; }
+html { background: var(--zs-ground); scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; color: var(--zs-text); background: var(--zs-ground); font: 400 1.0625rem/1.6 var(--zs-sans); -webkit-font-smoothing: antialiased; }
+img, svg { display: block; max-width: 100%; }
+a { color: var(--zs-blue); text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--zs-glow); outline-offset: 3px; border-radius: var(--zs-r-row); }
+.skip { position: absolute; left: -999px; top: 8px; z-index: 20; background: var(--zs-fill); color: var(--zs-on-fill); padding: 12px 18px; border-radius: var(--zs-r-key); font-weight: 600; }
+.skip:focus { left: 12px; }
+.wrap { width: min(var(--zs-content-max), 100% - 40px); margin-inline: auto; }
+h1, h2, .lbl { font-family: var(--zs-mono); font-weight: 700; letter-spacing: 0; margin: 0; }
+h1, h2, h3 { text-wrap: balance; }
+p, li, dd { text-wrap: pretty; }
+h1 { font-size: clamp(2rem, 5.2vw, 3rem); line-height: 1.12; }
+h2 { font-size: clamp(1.375rem, 3vw, 1.75rem); line-height: 1.2; margin: 44px 0 12px; }
+h3, .h3 { font: 600 1.125rem/1.35 var(--zs-sans); margin: 0; }
+.lbl { font-size: .875rem; color: var(--zs-soft); margin: 0 0 10px; }
+p { margin: 0; }
+p + p { margin-top: 12px; }
+.bar { position: sticky; top: 0; z-index: 10; background: var(--zs-ground); border-bottom: 1px solid var(--zs-line); padding-top: env(safe-area-inset-top, 0px); }
+.bar .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 12px; min-height: 64px; padding-block: 8px; }
+.brand { display: flex; align-items: center; gap: 10px; min-height: 48px; color: var(--zs-text); text-decoration: none; font: 700 1.25rem/1 var(--zs-mono); white-space: nowrap; }
+.brand img { width: 34px; height: 34px; border-radius: 9px; }
+.bar nav { display: flex; align-items: center; gap: 4px; }
+.bar nav a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 14px; border-radius: var(--zs-r-row); color: var(--zs-soft); font-weight: 600; font-size: .9375rem; text-decoration: none; white-space: nowrap; }
+.bar nav a:hover, .bar nav a[aria-current] { color: var(--zs-text); background: var(--zs-well); }
+@media (max-width: 760px) { .hide-s { display: none !important; } }
+.key { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: var(--zs-key-h); padding: 0 22px; border-radius: var(--zs-r-key); border: 1px solid transparent; font: 600 1rem/1.2 var(--zs-sans); text-decoration: none; text-align: center; cursor: pointer; transition: transform var(--zs-release-ms) ease, filter var(--zs-release-ms) ease; }
+.key:active { transform: scale(.97); transition-duration: var(--zs-press-ms); }
+.key.filled, .bar nav a.key { color: var(--zs-on-fill); background: linear-gradient(var(--zs-fill), var(--zs-fill)) padding-box, linear-gradient(to bottom, rgba(255,255,255,.32), color-mix(in srgb, var(--zs-fill) 65%, #000) 45%) border-box; }
+.key.filled:hover, .bar nav a.key:hover { color: var(--zs-on-fill); filter: brightness(1.08); }
+.bar nav a.key { min-height: 48px; padding: 0 18px; border-radius: var(--zs-r-header-key); }
+.key.tonal { color: var(--zs-text); background: linear-gradient(var(--zs-well), var(--zs-well)) padding-box, linear-gradient(to bottom, var(--zs-bevel), var(--zs-line) 45%) border-box; }
+.keys { display: grid; gap: 10px; margin-top: 28px; max-width: 34rem; }
+@media (min-width: 35em) { .keys { grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); } }
+.plate { background: var(--zs-plate); border: 1px solid var(--zs-line); border-radius: var(--zs-r-plate); box-shadow: 0 1px 0 var(--zs-bevel) inset; }
+.page { position: relative; isolation: isolate; padding-block: 40px 72px; }
+.page::before { content: ""; position: absolute; inset: 0 0 auto; height: 320px; z-index: -1; pointer-events: none; background: radial-gradient(60% 100% at 50% 0%, color-mix(in srgb, var(--zs-glow) 12%, transparent), transparent); }
+.lede { margin-top: 16px; max-width: 40rem; color: var(--zs-soft); font-size: clamp(1.0625rem, 1.8vw, 1.25rem); }
+.doc { max-width: 46rem; overflow-wrap: break-word; }
+.doc p, .doc li { color: var(--zs-soft); }
+.doc strong, .doc b { color: var(--zs-text); font-weight: 600; }
+.doc ul, .doc ol { padding-left: 1.3em; }
+.doc li + li { margin-top: 6px; }
+dl.rows { margin: 16px 0 0; padding: 4px 0; }
+dl.rows > div { padding: 14px 18px; }
+dl.rows > div + div { border-top: 1px solid var(--zs-line); }
+dl.rows dt { font-weight: 600; color: var(--zs-text); }
+dl.rows dd { margin: 2px 0 0; color: var(--zs-soft); }
+.cards { display: grid; gap: 12px; margin-top: 24px; }
+@media (min-width: 840px) { .cards { grid-template-columns: 1fr 1fr; } }
+.card { padding: 22px; display: flex; flex-direction: column; gap: 6px; }
+.card p { color: var(--zs-soft); }
+.card .key { margin-top: auto; align-self: start; }
+.card p:last-of-type { margin-bottom: 14px; }
+.mail { color: var(--zs-text); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+footer { border-top: 1px solid var(--zs-line); padding: 28px 0 calc(28px + env(safe-area-inset-bottom, 0px)); color: var(--zs-soft); }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; align-items: center; }
+footer nav { display: flex; flex-wrap: wrap; gap: 2px; margin-inline: -12px; }
+footer nav a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 12px; color: var(--zs-soft); border-radius: var(--zs-r-row); }
+footer nav a:hover, footer nav a[aria-current] { color: var(--zs-text); }
+footer .lic { flex-basis: 100%; font-size: .9375rem; }
+@media (min-width: 2200px) { html { font-size: 130%; } .wrap { width: min(1600px, 100% - 96px); } }
+@media (min-width: 3200px) { html { font-size: 180%; } .wrap { width: min(2400px, 100% - 160px); } }
+@media (prefers-reduced-motion: reduce) { .key { transition: none; } .key:active { transform: none; } }
+:root { --site-accent: var(--zs-glow); --site-accent-text: var(--zs-blue); }
+.doc.wide { max-width: 46rem; }
+.soft, .intro { color: var(--zs-soft); }
+.intro { max-width: 38em; margin-top: 12px; font-size: 1.125rem; }
+.ticks { list-style: none; margin: 22px 0 0; padding: 0; display: grid; gap: 10px; }
+.ticks li { display: flex; gap: 12px; align-items: flex-start; }
+.ticks svg { width: 20px; height: 20px; flex: none; margin-top: .22em; color: var(--site-accent-text); }
+.note { margin-top: 20px; padding: 14px 16px; border-radius: var(--zs-r-note); background: var(--zs-well); border-left: 3px solid var(--site-accent); color: var(--zs-text); font-size: .9375rem; }
+@media (min-width: 860px) { .chapter { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(48px, 7vw, 112px); } .chapter:nth-of-type(even) .phone { order: -1; } .chapter .phone { --pw: 18.75rem; } }
+ul.rows { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 40px; }
+.plate > ul.rows, .plate.ul-rows { padding: 8px 20px; }
+ul.rows li { display: flex; align-items: flex-start; gap: 14px; padding: 14px 0; }
+ul.rows .tile { width: 40px; height: 40px; border-radius: var(--zs-r-feature-tile); background: var(--zs-chosen); color: var(--site-accent-text); display: grid; place-items: center; flex: none; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--site-accent) 40%, transparent); }
+ul.rows .tile svg { width: 21px; height: 21px; }
+ul.rows p { color: var(--zs-soft); font-size: .9375rem; margin-top: 2px; }
+@media (min-width: 840px) { ul.rows { grid-template-columns: repeat(2, minmax(0, 1fr)); } .plate > ul.rows { padding: 12px 28px; } ul.rows.one { grid-template-columns: minmax(0, 1fr); } }
+@media (min-width: 1280px) { ul.rows:not(.one) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.pledge li::before, .promises li::before, .perm.off b::before { content: ""; background: var(--zs-risky-line);
+-webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round'><circle cx='12' cy='12' r='9.5'/><path d='m5.3 5.3 13.4 13.4'/></svg>") center / contain no-repeat;
+mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round'><circle cx='12' cy='12' r='9.5'/><path d='m5.3 5.3 13.4 13.4'/></svg>") center / contain no-repeat; }
+.timeline { list-style: none; margin: 0; padding: 0 0 0 30px; position: relative; }
+.timeline::before { content: ""; position: absolute; left: 6px; top: 12px; bottom: 12px; width: 2px; background: var(--zs-line); }
+.timeline > li { position: relative; padding-bottom: 36px; }
+.timeline > li::before { content: ""; position: absolute; left: -30px; top: .42em; width: 14px; height: 14px; border-radius: 50%; background: var(--zs-ground); border: 2px solid var(--zs-edge); }
+.timeline > li.latest::before { background: var(--site-accent); border-color: var(--site-accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--site-accent) 25%, transparent); }
+.timeline h2 { font-size: 1.375rem; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.timeline .meta { font: 500 .9375rem/1.4 var(--zs-sans); color: var(--zs-soft); }
+.chip { display: inline-block; font: 600 .75rem/1.3 var(--zs-sans); padding: 3px 10px; border-radius: var(--zs-r-chip); background: var(--zs-chosen); color: var(--zs-on-chosen); box-shadow: inset 0 0 0 1px var(--site-accent); }
+.timeline ul { margin: 10px 0 0; padding-left: 1.2em; }
+.timeline ul li { margin: 6px 0; }
+.doc h3.part { font: 700 1.125rem/1.4 var(--zs-mono); }
+.doc ul.rows { padding: 0; }
+.doc ul.rows li { margin: 0; }
+.doc ul.rows h3 { margin: 0; }
+.doc .stats li { margin: 0; }
+.doc li::marker { color: var(--site-accent-text); }
+.doc .meta { color: var(--zs-soft); font-weight: 600; }
+.doc .intro { margin-top: 10px; font-size: 1.0625rem; }
+.doc .plate + p, .doc .plate + h3 { margin-top: 24px; }
+.doc code, .doc pre { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: .9em; background: var(--zs-well); border-radius: 6px; }
+.doc code { padding: .1em .4em; }
+.doc pre code { padding: 0; background: none; }
+.doc pre { padding: 16px 18px; overflow-x: auto; line-height: 1.7; border: 1px solid var(--zs-line); border-radius: var(--zs-r-row); }
+.doc .tbl { overflow-x: auto; max-width: 100%; }
+.doc li, .doc p, .timeline li { overflow-wrap: anywhere; }
+.doc table { width: 100%; border-collapse: collapse; font-size: .9375rem; }
+.doc th, .doc td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--zs-line); vertical-align: top; }
+.doc th { font-weight: 600; background: var(--zs-well); }
+.mail { font-weight: 600; overflow-wrap: anywhere; user-select: all; }
+.doc .promises { list-style: none; margin: 0; padding: 6px 0; }
+.promises li { display: flex; gap: 12px; align-items: flex-start; padding: 12px 18px; font-weight: 600; margin: 0; }
+.promises li + li { border-top: 1px solid var(--zs-line); }
+.promises li::before { flex: none; width: 1.1em; height: 1.1em; margin-top: .25em; }
+.perms { padding: 4px 0; }
+.perms .hint { padding: 12px 18px; color: var(--zs-soft); font-size: .9375rem; }
+.perm { display: flex; flex-direction: column; gap: 2px; padding: 14px 18px; }
+.perm + .perm, .perms .hint + .perm { border-top: 1px solid var(--zs-line); }
+.perm b { font-weight: 600; }
+.perm span { color: var(--zs-soft); font-size: .9375rem; }
+.perm.off b::before { display: inline-block; width: 1em; height: 1em; margin-right: .5em; vertical-align: -.14em; }
+.log > div { padding: 16px 18px; }
+.log > div + div { border-top: 1px solid var(--zs-line); }
+.log h4 { margin: 0; font: 600 1.0625rem/1.4 var(--zs-sans); }
+.log p { margin-top: 6px; color: var(--zs-soft); }
+.stats { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(9.5em, 100%), 1fr)); gap: 10px; padding: 0; }
+.stats .plate { padding: 14px 16px; margin: 0; }
+.stats .n { font: 700 clamp(1.5rem, 3.4vw, 2rem)/1.1 var(--zs-mono); font-variant-numeric: tabular-nums; }
+.stats .n + p { margin-top: 6px; color: var(--zs-soft); font-size: .9375rem; }
+.toc { display: flex; flex-wrap: wrap; gap: 8px; }
+.toc a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 16px; border-radius: var(--zs-r-key); border: 1px solid var(--zs-line); background: var(--zs-well); color: var(--zs-text); font-weight: 600; font-size: .9375rem; text-decoration: none; }
+.toc a:hover { border-color: var(--site-accent); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.doc section + section { margin-top: clamp(28px, 4vw, 48px); }
+.doc .plate + .plate, .doc .plate + .stats, .doc .stats + h3, .doc .plate + h3 { margin-top: 16px; }
+.doc .plate .lbl { font: 700 .875rem/1.4 var(--zs-mono); color: var(--zs-soft); margin-bottom: 8px; }
+.doc .plate > .note:first-child { margin-top: 0; }
+.doc .plate { padding: 14px 18px; }
+.doc .plate .ticks { margin-top: 14px; }
+.doc .plate .note + .ticks, .doc .plate .note + ul.rows { margin-top: 14px; }
+.doc ul.rows.bare li { padding: 10px 0; }
+.doc ul.rows.bare b, .doc ul.rows.bare h3 { font-weight: 600; }
+.doc .ticks.dated b { display: block; font: 700 .875rem/1.4 var(--zs-mono); color: var(--zs-soft); margin-bottom: 2px; }
+.doc .tbl { overflow-x: auto; }
+.wpt { width: 100%; border-collapse: collapse; font-size: .9375rem; line-height: 1.45; font-variant-numeric: tabular-nums; }
+.wpt th, .wpt td { text-align: left; vertical-align: top; padding: 10px 16px 10px 0; border-bottom: 1px solid var(--zs-line); }
+.wpt th:last-child, .wpt td:last-child { padding-right: 0; }
+.wpt tbody tr:last-child > * { border-bottom: 0; }
+.wpt thead th { font: 700 .875rem/1.3 var(--zs-mono); color: var(--zs-soft); }
+.wpt tbody th { font-weight: 600; width: 44%; }
+.wpt td { color: var(--zs-soft); }
+.wpt .n { text-align: right; white-space: nowrap; }
+.wpt td.n { font: 700 .9375rem/1.45 var(--zs-mono); color: var(--zs-text); }
+.wpt.units tbody th { width: 22%; }
+.wpt.units .n { width: 4.5em; padding-right: 24px; }
+@media (max-width: 640px) {
+.wpt, .wpt tbody, .wpt tr, .wpt th, .wpt td { display: block; width: auto !important; }
+.wpt thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.wpt tbody tr { padding: 12px 0; border-bottom: 1px solid var(--zs-line); }
+.wpt tbody tr:first-child { padding-top: 0; }
+.wpt tbody tr:last-child { border-bottom: 0; padding-bottom: 0; }
+.wpt th, .wpt td { padding: 0; border-bottom: 0; }
+.wpt td { margin-top: 4px; }
+.wpt .n { text-align: left; white-space: normal; }
+.wpt td.n[data-unit]::after { content: " " attr(data-unit); font-family: var(--zs-sans, inherit); font-weight: 400; color: var(--zs-soft); }
+}
+.doc ul.rows:not(.bare) { grid-template-columns: minmax(0, 1fr) !important; }
+.doc ul.rows.bare { grid-template-columns: minmax(0, 1fr) !important; }
+@media (min-width: 840px) { .doc ul.rows.bare { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/icon.svg" alt="" width="34" height="34"><span>Steward</span></a>
+    <nav aria-label="Guide pages"><a class="hide-s" href="index.html">Home</a><a class="hide-s" href="guide.html">Guide</a><a class="hide-s" href="cookbook.html">Cookbook</a><a class="hide-s" href="runbook.html">Runbook</a><a class="hide-s" href="faq.html">Questions</a><a class="hide-s" href="report.html">Report a bug</a><a class="key" href="https://play.google.com/store/apps/details?id=com.zanoshky.steward">Get the app</a></nav>
+  </div>
+</header>
+<main id="main" class="page">
+  <div class="wrap">
+    <p class="lbl">Legal</p>
+    <h1>Privacy policy</h1>
+    <p class="lede">What stays on your phone, what goes to the server, who helps run it and how long anything is kept.</p>
+    <div class="doc">
+<p class="meta">Last updated 11 November 2026</p>
+      <p>Steward: Live Flight Tracker is an Android app made by Marko Zanoski. It watches the flights you follow and tells you when something changes. To do that it needs a small server of its own. This page says what stays on your phone, what goes to that server, who helps run it and how long anything is kept.</p>
+
+      <h2>Who is responsible</h2>
+      <p>Marko Zanoski, Susi-Nicoletti-Weg 4/17, 1100 Wien, Austria, is the controller for the data described here. Contact: <a href="mailto:support@zanoski.com">support@zanoski.com</a>.</p>
+
+      <h2>Promises</h2>
+      <ul class="promises">
+        <li>No accounts and no sign in.</li>
+        <li>No ads and no advertising identifiers.</li>
+        <li>No analytics, crash reporting or tracking libraries.</li>
+        <li>No AI service.</li>
+        <li>No selling of data. What the server keeps is used only to watch your flights, and goes only to the services named below.</li>
+      </ul>
+
+      <h2>What stays on your phone</h2>
+      <ul>
+        <li><strong>Your calendar, when Steward reads it.</strong> Gmail puts flight bookings into Google Calendar. If you allow calendar access, which Steward asks for only after you tap Find in my calendar or Look in my calendar, it reads events from yesterday to about eleven months ahead on the phone: their title, notes, place and time. It keeps only events that say flight, and from those only the flight number and the day. Nothing from your calendar leaves the phone. When you tap Add on a found flight, that flight's number and day are sent to the server like a flight you typed. Turn it off in Settings with Look in my calendar.</li>
+        <li><strong>Flights written into your calendar.</strong> Keep flights in my calendar is off until you turn it on. Then Steward writes one event per flight you follow into a calendar on your phone, keeps it up to date and removes it when you stop following the flight. Turning the switch off takes every event it wrote back out. Steward writes these on the phone; if that calendar syncs to an online account, your calendar app sends the event there like any other.</li>
+        <li><strong>Boarding passes.</strong> When you share or open a PDF, a Wallet pass or a screenshot with Steward, the barcode is read on the phone. Steward keeps only the barcode text, which holds the name, booking code and seat printed on the pass; the file itself is not kept. The pass never leaves the phone. Only the flight number, day and seat it finds are sent, to follow that flight.</li>
+        <li><strong>Your trips and Passport.</strong> A copy of every flight you follow, so the app works offline and Passport can count the flights you have flown.</li>
+        <li><strong>Your settings.</strong> Alert switches, the airport times you set, the look and the flights you marked Not mine.</li>
+      </ul>
+      <p>Steward is left out of Android's cloud backup and out of the copy to a new phone on purpose, because the install key and your boarding passes belong to this phone.</p>
+
+      <h2>What leaves your phone</h2>
+      <p>The app talks to one server, api.steward.zanoski.com, over HTTPS. The one exception is a plane photo, which you open yourself (see below). It sends:</p>
+      <div class="tbl">
+      <table>
+        <thead><tr><th scope="col">What</th><th scope="col">Why</th></tr></thead>
+        <tbody>
+          <tr><td>An install id and its key, made by the server the first time the app opens</td><td>So the server knows which phone is asking. The server stores only a one way hash of the key.</td></tr>
+          <tr><td>A device hash: a one way hash of Android's id for this app on this phone</td><td>So a reinstall counts as the same phone. Android's id itself never leaves the phone.</td></tr>
+          <tr><td>A push token from Google Firebase Cloud Messaging</td><td>So alerts can reach your phone.</td></tr>
+          <tr><td>The flights you look up and follow: flight number and day</td><td>To find the flight and watch it for you.</td></tr>
+          <tr><td>The seat you add to a flight, up to 8 characters</td><td>Kept with your trip on the server. It is never shown on a share link.</td></tr>
+          <tr><td>For the weather card: the arrival airport&#39;s position, rounded to about a kilometre, and the landing time</td><td>To show the forecast where your flight lands. It is the airport&#39;s place, never yours.</td></tr>
+          <tr><td>When you open a photo of your plane: the plane&#39;s registration, like D-AIMA</td><td>To find a photo of that plane. It names the aircraft, never you.</td></tr>
+          <tr><td>The route and times of flights people follow or look up</td><td>Shown to every Steward user on the Sky tab as a route with its take off and landing times, with no flight number, airline or anything that says who follows it, and only from 30 days before take off to 7 days after landing.</td></tr>
+          <tr><td>The Google Play purchase token, the plan, and a random account number made on your phone (Play calls it the obfuscated account id)</td><td>To check your subscription with Google Play and to keep a purchase tied to the person who bought it.</td></tr>
+          <tr><td>When you buy 10 more flights: the Google Play purchase token of the pack</td><td>To check the pack with Google Play and add its flights to your plan.</td></tr>
+          <tr><td>When you use an access code from us: a record that this phone used it, the plan and its end date. The code itself is kept only in scrambled form</td><td>To give that phone the plan for the days the code covers, and to stop one code being used more often than it allows.</td></tr>
+          <tr><td>When this phone gets free flights: a record named by a scrambled form of the device hash, how many free flights it used, and which flights until they are done</td><td>To give the free flights once per phone. This record stays after Delete my data, so erasing does not hand them out again; it holds no flight, name or account, only the scrambled phone and a number, and goes about 400 days after the last free flight.</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Plans count the flights you follow each month, so the server also keeps, with your purchase, a short record per counted flight: which flight, the month, and whether it came from the plan or a pack, and when it was given back if you removed it within the hour. It keeps the packs you bought the same way. Connections and flights another of your phones already follows are not counted.</p>
+      <p>Like any connection on the internet, the server sees your IP address. It is used only in memory, to allow at most 5 new installs per address per hour, and is forgotten within the hour. It is not written to the database, and the server logs carry no install key and no account number.</p>
+      <p>Steward never asks for your contacts, your camera or your microphone, and never reads Gmail itself. Your rough location, if you allow it, stays on the phone (see below).</p>
+
+      <h2 id="photos">Photos of your plane</h2>
+      <p>Tap the aircraft on a flight, or the plane on My plane, and Steward shows a photo of that very plane. Our server asks <a href="https://www.planespotters.net/">Planespotters.net</a> for a photo by the plane&#39;s registration only. The phone then loads the photo itself from Planespotters, so Planespotters sees your phone&#39;s IP address for that one request, under its own privacy policy. Nothing else is sent, and nothing happens unless you open a photo. The photo is not saved on your phone or on our server, and each one names its photographer with a link to its page.</p>
+
+      <h2>Leaving for the airport</h2>
+      <p>The reminder to leave for the airport is worked out on the phone from the flight's departure and the two times you set in Settings: Be at the airport and Time to the airport.</p>
+      <p>If you turn on From where I am, Steward asks for your rough location (not your precise location, and never in the background). When a flight leaves within the next 12 hours, while Steward is open, it takes one rough fix and estimates the drive to the airport from the straight line distance. The estimate can only move your leave reminder earlier. Your position itself is never stored: Steward keeps only the drive time it worked out, uses it for at most 6 hours, and never sends your location to our server or anyone else. Turn it off in Android's settings for Steward at any time.</p>
+      <p>Directions opens your own maps app with the airport as the destination, and that app works under its own privacy policy.</p>
+
+      <h2>Share links</h2>
+      <p>Share ETA makes a link you can send to anyone. Anyone who has the link can see the flight on a web page, with no app and no account: the flight number, the route, the times, the gate and terminal, the baggage belt, the status and the aircraft type. It never shows your seat, your name or anything about your phone. The page uses no cookies and loads nothing from outside the server.</p>
+      <p>A link ends by itself 6 hours after the flight reaches the gate, or 48 hours after its departure at most. To end it sooner, tap Stop sharing the live link on the flight, or remove the flight from Steward: the link is deleted with it.</p>
+
+      <h2>Who helps run Steward</h2>
+      <ul>
+        <li><strong>AeroDataBox</strong> gives the flight data. The server asks it about a flight by its number and day, about the aircraft flying it, and asks to be told when flights with that number change. AeroDataBox gets nothing about you: no install id, no seat, no push token, and one request serves everyone who follows the same flight.</li>
+        <li><strong>Google Firebase Cloud Messaging</strong> carries the alerts to your phone: your push token and the flight news of the alert, never your seat. Steward uses only this part of Firebase: no Firebase Analytics and no Crashlytics.</li>
+        <li><strong>Google Play</strong> takes the payment. The server checks your purchase token with Google Play, and Google Play tells the server when a subscription renews, ends or is refunded.</li>
+        <li><strong>MET Norway</strong> (the Norwegian Meteorological Institute) and <strong>Open-Meteo</strong> give the weather forecast. The server asks them for the forecast at the arrival airport and nothing else: they get the airport&#39;s rounded position from our server, never your location, install id or anything about you. One answer serves everyone landing at the same airport.</li>
+        <li><strong>Planespotters.net</strong> gives the plane photos, by registration only (see Photos of your plane).</li>
+        <li><strong>Railway</strong> hosts the server and its database, in its EU West region in Amsterdam, the Netherlands.</li>
+      </ul>
+      <p>Railway and Google are based in the United States. Where their staff or systems can reach the data from outside the EU, the transfer is covered by the EU Standard Contractual Clauses in their data processing terms, or by the EU US Data Privacy Framework where the company is certified under it.</p>
+
+      <h2>How long it is kept</h2>
+      <ul>
+        <li>A flight you follow is deleted from the server 90 days after the flight, with its share link. Remove it in the app and it goes at once.</li>
+        <li>An install that has not been seen for 400 days, and holds no live subscription, is deleted with its trips and links.</li>
+        <li>A purchase record is deleted 400 days after the subscription ended, once no phone holds it.</li>
+        <li>The record of a flight counted on your plan is deleted after 400 days. The packs you bought, and the flights used from them, stay while you have a purchase with us, because pack flights never run out; they go with your last purchase record.</li>
+        <li>Flight data that nobody follows is deleted after 7 days. It holds no personal data.</li>
+        <li>What is on your phone stays until you remove it or uninstall the app.</li>
+      </ul>
+
+      <h2>Legal bases</h2>
+      <p>Watching your flights, sending alerts and checking your subscription: our contract with you (GDPR Art. 6(1)(b)). The install limit per address, the once per phone record of free flights and the check that a purchase belongs to its buyer: our legitimate interest in keeping the service safe from abuse (Art. 6(1)(f)).</p>
+
+      <h2>Payments</h2>
+      <p>Steward is free to download, and using it needs a subscription bought through Google Play, apart from any free flights a new phone is offered. Google handles the payment under its own privacy policy. We receive the purchase token to check the subscription, and no card details.</p>
+
+      <h2>Permissions</h2>
+      <p>Every permission Steward has, and why:</p>
+      <ul>
+        <li><strong>Internet and network state</strong>: to reach the server.</li>
+        <li><strong>Notifications</strong>: for alerts and the live update on the lock screen. On Android 16 and newer, the promoted notification permission lets the live update sit in the status bar.</li>
+        <li><strong>Alarms and reminders (exact alarms)</strong>: so check in, leave and boarding reminders come at the right minute. Asked for in the app.</li>
+        <li><strong>Run at startup</strong>: to set the reminders again after a restart or an update.</li>
+        <li><strong>Receive push messages and keep the phone awake briefly</strong>: used by Firebase to deliver an alert.</li>
+        <li><strong>Google Play billing</strong>: for the subscription.</li>
+        <li><strong>Read calendar</strong>: Find in my calendar, as above. Asked for only after you tap it.</li>
+        <li><strong>Write calendar</strong>: Keep flights in my calendar, as above. Asked for only when you turn it on.</li>
+        <li><strong>Rough location</strong>: From where I am, as above. Asked for only when you turn it on, used on the phone only.</li>
+      </ul>
+
+      <h2>This guide</h2>
+      <p>This guide uses no cookies, no analytics and no outside fonts or scripts. The guide is hosted on GitHub Pages, which keeps short server logs to run and protect the service.</p>
+
+      <h2>Children</h2>
+      <p>Steward is not directed at children.</p>
+
+      <h2 id="delete">Deleting your data</h2>
+      <p>In the app, open Settings, then <strong>Delete my data</strong>. The server erases this phone at once: its trips, seats, share links, push token and install, and the purchase record when no other phone of yours holds it, together with the packs bought on it and the flights counted. One thing waits to the end of the month: the number of flights counted on your plan this month, with the flights themselves wiped, so that erasing and buying again does not start the month afresh. It holds only Google Play's account number for the purchase and is deleted when the month is over. Then the app takes out the calendar events it wrote, clears everything on the phone and closes. There is no other waiting period and no backup copy kept by us.</p>
+      <p>Remove a single flight in the app and the server deletes it and its share link at once. If you uninstalled Steward before deleting, what the server keeps is deleted by itself 400 days after the phone was last seen; to have it deleted sooner, write to <a href="mailto:support@zanoski.com">support@zanoski.com</a> with the number and day of a flight you followed or a share link, so we can find the install.</p>
+      <p>Deleting your data does not cancel a subscription. Cancel it in Google Play, which keeps its own purchase records under its own policy.</p>
+      <p>A copy of your data: Settings, then <strong>Download my data</strong> saves everything the server keeps about your phone as a JSON file.</p>
+
+      <h2>Your rights</h2>
+      <p>Under the GDPR you can ask for a copy of your data, a correction, deletion, a limit on its use or a copy in a common file format, and you can object to processing based on legitimate interest. The copy and the deletion are in the app itself (Settings, Your data); for the rest, or if you prefer email, write to <a href="mailto:support@zanoski.com">support@zanoski.com</a> and you get an answer within one month. You can also complain to the Austrian data protection authority, Datenschutzbehörde, Barichgasse 40 to 42, 1030 Wien (<a href="https://www.dsb.gv.at">dsb.gv.at</a>), or to the authority where you live.</p>
+
+      <h2 id="support">Help and bug reports</h2>
+      <p>If you write to <a href="mailto:support@zanoski.com">support@zanoski.com</a>, your message, your address and what you send with it are kept in our mailbox (Hostinger, in the EU) for as long as we need to help you, then deleted. Bug reports and ideas on GitHub (<a href="https://zanoshky.github.io/steward-app/report.html">Report a bug</a>) are public on GitHub under your GitHub account, so leave out booking codes, boarding passes and anything else personal.</p>
+
+      <h2>Changes</h2>
+      <p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+      <h2 id="credits">Credits</h2>
+      <p>Flight data comes from <a href="https://aerodatabox.com/">AeroDataBox</a>.</p>
+      <p id="weather">Weather data comes from <a href="https://www.met.no/en">MET Norway</a> (the Norwegian Meteorological Institute) and <a href="https://open-meteo.com/">Open-Meteo</a>, both under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Steward blends their forecasts and adds its own tips; neither stands behind those tips.</p>
+      <p id="planespotters">Plane photos come from <a href="https://www.planespotters.net/">Planespotters.net</a>. Each photo belongs to its photographer, who is named under it with a link to the photo page.</p>
+      <p> The map uses <a href="https://www.naturalearthdata.com/">Natural Earth</a>, in the public domain. The type is Archivo, under the <a href="https://openfontlicense.org/">SIL Open Font License</a>; its license text ships inside the app.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about privacy: <a href="mailto:support@zanoski.com">support@zanoski.com</a></p>
+    </div>
+
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Steward by <a href="https://zanoski.com">Marko Zanoski</a></span>
+    <nav aria-label="Footer"><a href="index.html">Home</a><a href="guide.html">Guide</a><a href="faq.html">Questions</a><a href="report.html">Report a bug</a><a href="privacy.html" aria-current="page">Privacy</a><a href="delete.html">Delete data</a><a href="terms.html">Terms</a></nav>
+    <p class="lic">Guide text and images are shared under CC BY 4.0. The Steward app itself is proprietary.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -3,6 +3,6 @@ contact_links:
   - name: User guide
     url: https://zanoshky.github.io/steward-app/
     about: Flights, the live update, alerts, the boarding pass, Passport, the subscription, fixes and answers to common questions.
-  - name: steward.zanoski.com
-    url: https://steward.zanoski.com
-    about: The Steward website, with the privacy policy, data deletion and the terms.
+  - name: Privacy policy
+    url: https://zanoshky.github.io/steward-app/privacy.html
+    about: How Steward handles your data, how to delete it, and the contact details.

@@ -10,7 +10,6 @@ from pathlib import Path
 D = Path(__file__).parent / "docs"
 REPO = "https://github.com/Zanoshky/steward-app"
 PLAY = "https://play.google.com/store/apps/details?id=com.zanoshky.steward"
-SITE = "https://steward.zanoski.com"
 MAIL = "support@zanoski.com"
 SUBS = "https://play.google.com/store/account/subscriptions"
 NAV = [("index.html", "Home"), ("guide.html", "Guide"), ("cookbook.html", "Cookbook"), ("runbook.html", "Runbook"), ("faq.html", "Questions"), ("report.html", "Report a bug")]
@@ -26,8 +25,8 @@ def page(name, title, desc, body):
             raise SystemExit(f"{name}: dash {bad!r} in copy")
     nav = "".join(f'<a class="hide-s" href="{h}"{" aria-current=\"page\"" if h == name else ""}>{t}</a>' for h, t in NAV)
     foot = "".join(f'<a href="{h}"{" aria-current=\"page\"" if h == name else ""}>{t}</a>' for h, t in
-                   [(SITE, "Home"), ("index.html", "User guide"), ("faq.html", "Questions"), ("report.html", "Report a bug"),
-                    (f"{SITE}/privacy", "Privacy"), (f"{SITE}/delete", "Delete data"), (f"{SITE}/terms", "Terms")])
+                   [("index.html", "Home"), ("guide.html", "Guide"), ("faq.html", "Questions"), ("report.html", "Report a bug"),
+                    ("privacy.html", "Privacy"), ("delete.html", "Delete data"), ("terms.html", "Terms")])
     html = f"""<!doctype html>
 <html lang="en">
 <head>
@@ -209,7 +208,7 @@ page("guide.html", "Guide", "How to use Steward: Flights, adding a flight, the f
     <p style="margin-top:12px">Prices are the listed ones in US dollars; Google Play shows your own price before you pay. New subscribers get 3 days free, one trial per Google account. After the trial the subscription starts unless you cancel in Google Play before it ends. A flight counts when you follow it. A connection on the same trip is free (a flight leaving from where your last one landed, within 24 hours), and so is a flight another of your phones already follows. A flight removed within an hour is given back, and the count starts again on the 1st. On Steward and Pro, 10 more flights cost 1.99 and never run out. If the subscription ends, your trips stay in the app as a read only list.</p>
 
     <h2>Privacy</h2>
-    <p>No ads, no tracking, no analytics and no sign in. To watch a flight, Steward sends its server the flight number, the day and the seat you added, and a push token so alerts can reach your phone. Your calendar is read on the phone, and only the flight number and day of a flight you add leave it. Boarding passes stay on your phone, sealed with a key only it holds. From where I am uses a rough location on the day of travel, kept on this phone. A plane photo is looked up by the plane's registration only, and only when you open it. The full <a href="{SITE}/privacy">privacy policy</a> says what is kept and for how long.</p>
+    <p>No ads, no tracking, no analytics and no sign in. To watch a flight, Steward sends its server the flight number, the day and the seat you added, and a push token so alerts can reach your phone. Your calendar is read on the phone, and only the flight number and day of a flight you add leave it. Boarding passes stay on your phone, sealed with a key only it holds. From where I am uses a rough location on the day of travel, kept on this phone. A plane photo is looked up by the plane's registration only, and only when you open it. The full <a href="privacy.html">privacy policy</a> says what is kept and for how long.</p>
 
     <h2>Accessibility</h2>
     <p>Light and dark looks, big text and TalkBack labels. Buttons are at least 48 dp, and travel day mode reads as one sentence with TalkBack.</p>
@@ -374,7 +373,7 @@ page("runbook.html", "Runbook", "When something in Steward goes wrong: alerts no
 
     <h2>Delete my data</h2>
     <p>Steward has no account; what its server keeps belongs to the phone the app is on.</p>
-    <ol><li>Settings, Promises, permissions and your data, Download my data first if you want a copy.</li><li>Settings, Promises, permissions and your data, Delete my data, Delete.</li><li>Already uninstalled? Read <a href="{SITE}/delete">{SITE.removeprefix("https://")}/delete</a>, or write to <span class="mail">{MAIL}</span> with the number and day of a flight you followed.</li><li>Deleting data does not cancel the subscription. Cancel it in Google Play.</li><li>One thing waits to the end of the month: how many flights your plan counted this month, with the flights themselves wiped, so erasing does not start the month afresh.</li></ol>
+    <ol><li>Settings, Promises, permissions and your data, Download my data first if you want a copy.</li><li>Settings, Promises, permissions and your data, Delete my data, Delete.</li><li>Already uninstalled? Read <a href="delete.html">the deletion page</a>, or write to <span class="mail">{MAIL}</span> with the number and day of a flight you followed.</li><li>Deleting data does not cancel the subscription. Cancel it in Google Play.</li><li>One thing waits to the end of the month: how many flights your plan counted this month, with the flights themselves wiped, so erasing does not start the month afresh.</li></ol>
     </div>
 """)
 
@@ -405,7 +404,7 @@ page("faq.html", "Questions", "Answers to common questions about Steward: the su
     <p>No. There is no sign in and no email. The subscription belongs to the Google account that bought it.</p>
 
     <h2>What leaves my phone?</h2>
-    <p>The flight number, the day and the seat you added, and a push token so alerts can reach you. Your calendar is read on the phone, and only the flight number and day of a flight you add leave it. Boarding passes stay on your phone, sealed. See the <a href="{SITE}/privacy">privacy policy</a>.</p>
+    <p>The flight number, the day and the seat you added, and a push token so alerts can reach you. Your calendar is read on the phone, and only the flight number and day of a flight you add leave it. Boarding passes stay on your phone, sealed. See the <a href="privacy.html">privacy policy</a>.</p>
 
     <h2>Does Steward read my email?</h2>
     <p>No. It reads flights Gmail put into your calendar, on the phone. When you share a booking email to Steward yourself, it finds the flight numbers and date in that text and keeps nothing else.</p>
@@ -441,7 +440,7 @@ page("faq.html", "Questions", "Answers to common questions about Steward: the su
     <p>Google Play takes the payment, so refunds follow Google Play's rules. The <a href="runbook.html">runbook</a> has the steps.</p>
 
     <h2>How do I delete my data?</h2>
-    <p>Settings, Promises, permissions and your data, Delete my data. Without the app, read <a href="{SITE}/delete">the deletion page</a>.</p>
+    <p>Settings, Promises, permissions and your data, Delete my data. Without the app, read <a href="delete.html">the deletion page</a>.</p>
     </div>
 """)
 
@@ -477,5 +476,20 @@ page("report.html", "Report a bug", "How to report a Steward bug or ask for a fe
 
     <h2>Other ways</h2>
     <p>No GitHub account, or something private? Write to <span class="mail">{MAIL}</span> (<a href="mailto:{MAIL}">write an email</a>). In the app: Settings, Help, Write to me.</p>
+    </div>
+""")
+
+
+# Pages ported from the old site (privacy, terms, delete): src/<name>.body.html holds
+# title, description, h1, lede, a line "@@@", then the body. Links are already the guide's own.
+for _n in ("privacy", "terms", "delete"):
+    _t, _d, _h, _l, _b = (D.parent / "src" / f"{_n}.body.html").read_text().split("\n", 4)
+    _b = _b.split("@@@\n", 1)[1].strip()
+    page(f"{_n}.html", _h, _d,
+         f"""    <p class="lbl">Legal</p>
+    <h1>{_h}</h1>
+    <p class="lede">{_l}</p>
+    <div class="doc">
+{_b}
     </div>
 """)

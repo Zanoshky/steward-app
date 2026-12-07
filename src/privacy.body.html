@@ -1,0 +1,137 @@
+Privacy policy for Steward
+What Steward keeps on your phone, what it sends to its server to watch your flights, who helps run it and how long anything is kept.
+Privacy policy
+What stays on your phone, what goes to the server, who helps run it and how long anything is kept.
+@@@
+<p class="meta">Last updated 11 November 2026</p>
+      <p>Steward: Live Flight Tracker is an Android app made by Marko Zanoski. It watches the flights you follow and tells you when something changes. To do that it needs a small server of its own. This page says what stays on your phone, what goes to that server, who helps run it and how long anything is kept.</p>
+
+      <h2>Who is responsible</h2>
+      <p>Marko Zanoski, Susi-Nicoletti-Weg 4/17, 1100 Wien, Austria, is the controller for the data described here. Contact: <a href="mailto:support@zanoski.com">support@zanoski.com</a>.</p>
+
+      <h2>Promises</h2>
+      <ul class="promises">
+        <li>No accounts and no sign in.</li>
+        <li>No ads and no advertising identifiers.</li>
+        <li>No analytics, crash reporting or tracking libraries.</li>
+        <li>No AI service.</li>
+        <li>No selling of data. What the server keeps is used only to watch your flights, and goes only to the services named below.</li>
+      </ul>
+
+      <h2>What stays on your phone</h2>
+      <ul>
+        <li><strong>Your calendar, when Steward reads it.</strong> Gmail puts flight bookings into Google Calendar. If you allow calendar access, which Steward asks for only after you tap Find in my calendar or Look in my calendar, it reads events from yesterday to about eleven months ahead on the phone: their title, notes, place and time. It keeps only events that say flight, and from those only the flight number and the day. Nothing from your calendar leaves the phone. When you tap Add on a found flight, that flight's number and day are sent to the server like a flight you typed. Turn it off in Settings with Look in my calendar.</li>
+        <li><strong>Flights written into your calendar.</strong> Keep flights in my calendar is off until you turn it on. Then Steward writes one event per flight you follow into a calendar on your phone, keeps it up to date and removes it when you stop following the flight. Turning the switch off takes every event it wrote back out. Steward writes these on the phone; if that calendar syncs to an online account, your calendar app sends the event there like any other.</li>
+        <li><strong>Boarding passes.</strong> When you share or open a PDF, a Wallet pass or a screenshot with Steward, the barcode is read on the phone. Steward keeps only the barcode text, which holds the name, booking code and seat printed on the pass; the file itself is not kept. The pass never leaves the phone. Only the flight number, day and seat it finds are sent, to follow that flight.</li>
+        <li><strong>Your trips and Passport.</strong> A copy of every flight you follow, so the app works offline and Passport can count the flights you have flown.</li>
+        <li><strong>Your settings.</strong> Alert switches, the airport times you set, the look and the flights you marked Not mine.</li>
+      </ul>
+      <p>Steward is left out of Android's cloud backup and out of the copy to a new phone on purpose, because the install key and your boarding passes belong to this phone.</p>
+
+      <h2>What leaves your phone</h2>
+      <p>The app talks to one server, api.steward.zanoski.com, over HTTPS. The one exception is a plane photo, which you open yourself (see below). It sends:</p>
+      <div class="tbl">
+      <table>
+        <thead><tr><th scope="col">What</th><th scope="col">Why</th></tr></thead>
+        <tbody>
+          <tr><td>An install id and its key, made by the server the first time the app opens</td><td>So the server knows which phone is asking. The server stores only a one way hash of the key.</td></tr>
+          <tr><td>A device hash: a one way hash of Android's id for this app on this phone</td><td>So a reinstall counts as the same phone. Android's id itself never leaves the phone.</td></tr>
+          <tr><td>A push token from Google Firebase Cloud Messaging</td><td>So alerts can reach your phone.</td></tr>
+          <tr><td>The flights you look up and follow: flight number and day</td><td>To find the flight and watch it for you.</td></tr>
+          <tr><td>The seat you add to a flight, up to 8 characters</td><td>Kept with your trip on the server. It is never shown on a share link.</td></tr>
+          <tr><td>For the weather card: the arrival airport&#39;s position, rounded to about a kilometre, and the landing time</td><td>To show the forecast where your flight lands. It is the airport&#39;s place, never yours.</td></tr>
+          <tr><td>When you open a photo of your plane: the plane&#39;s registration, like D-AIMA</td><td>To find a photo of that plane. It names the aircraft, never you.</td></tr>
+          <tr><td>The route and times of flights people follow or look up</td><td>Shown to every Steward user on the Sky tab as a route with its take off and landing times, with no flight number, airline or anything that says who follows it, and only from 30 days before take off to 7 days after landing.</td></tr>
+          <tr><td>The Google Play purchase token, the plan, and a random account number made on your phone (Play calls it the obfuscated account id)</td><td>To check your subscription with Google Play and to keep a purchase tied to the person who bought it.</td></tr>
+          <tr><td>When you buy 10 more flights: the Google Play purchase token of the pack</td><td>To check the pack with Google Play and add its flights to your plan.</td></tr>
+          <tr><td>When you use an access code from us: a record that this phone used it, the plan and its end date. The code itself is kept only in scrambled form</td><td>To give that phone the plan for the days the code covers, and to stop one code being used more often than it allows.</td></tr>
+          <tr><td>When this phone gets free flights: a record named by a scrambled form of the device hash, how many free flights it used, and which flights until they are done</td><td>To give the free flights once per phone. This record stays after Delete my data, so erasing does not hand them out again; it holds no flight, name or account, only the scrambled phone and a number, and goes about 400 days after the last free flight.</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Plans count the flights you follow each month, so the server also keeps, with your purchase, a short record per counted flight: which flight, the month, and whether it came from the plan or a pack, and when it was given back if you removed it within the hour. It keeps the packs you bought the same way. Connections and flights another of your phones already follows are not counted.</p>
+      <p>Like any connection on the internet, the server sees your IP address. It is used only in memory, to allow at most 5 new installs per address per hour, and is forgotten within the hour. It is not written to the database, and the server logs carry no install key and no account number.</p>
+      <p>Steward never asks for your contacts, your camera or your microphone, and never reads Gmail itself. Your rough location, if you allow it, stays on the phone (see below).</p>
+
+      <h2 id="photos">Photos of your plane</h2>
+      <p>Tap the aircraft on a flight, or the plane on My plane, and Steward shows a photo of that very plane. Our server asks <a href="https://www.planespotters.net/">Planespotters.net</a> for a photo by the plane&#39;s registration only. The phone then loads the photo itself from Planespotters, so Planespotters sees your phone&#39;s IP address for that one request, under its own privacy policy. Nothing else is sent, and nothing happens unless you open a photo. The photo is not saved on your phone or on our server, and each one names its photographer with a link to its page.</p>
+
+      <h2>Leaving for the airport</h2>
+      <p>The reminder to leave for the airport is worked out on the phone from the flight's departure and the two times you set in Settings: Be at the airport and Time to the airport.</p>
+      <p>If you turn on From where I am, Steward asks for your rough location (not your precise location, and never in the background). When a flight leaves within the next 12 hours, while Steward is open, it takes one rough fix and estimates the drive to the airport from the straight line distance. The estimate can only move your leave reminder earlier. Your position itself is never stored: Steward keeps only the drive time it worked out, uses it for at most 6 hours, and never sends your location to our server or anyone else. Turn it off in Android's settings for Steward at any time.</p>
+      <p>Directions opens your own maps app with the airport as the destination, and that app works under its own privacy policy.</p>
+
+      <h2>Share links</h2>
+      <p>Share ETA makes a link you can send to anyone. Anyone who has the link can see the flight on a web page, with no app and no account: the flight number, the route, the times, the gate and terminal, the baggage belt, the status and the aircraft type. It never shows your seat, your name or anything about your phone. The page uses no cookies and loads nothing from outside the server.</p>
+      <p>A link ends by itself 6 hours after the flight reaches the gate, or 48 hours after its departure at most. To end it sooner, tap Stop sharing the live link on the flight, or remove the flight from Steward: the link is deleted with it.</p>
+
+      <h2>Who helps run Steward</h2>
+      <ul>
+        <li><strong>AeroDataBox</strong> gives the flight data. The server asks it about a flight by its number and day, about the aircraft flying it, and asks to be told when flights with that number change. AeroDataBox gets nothing about you: no install id, no seat, no push token, and one request serves everyone who follows the same flight.</li>
+        <li><strong>Google Firebase Cloud Messaging</strong> carries the alerts to your phone: your push token and the flight news of the alert, never your seat. Steward uses only this part of Firebase: no Firebase Analytics and no Crashlytics.</li>
+        <li><strong>Google Play</strong> takes the payment. The server checks your purchase token with Google Play, and Google Play tells the server when a subscription renews, ends or is refunded.</li>
+        <li><strong>MET Norway</strong> (the Norwegian Meteorological Institute) and <strong>Open-Meteo</strong> give the weather forecast. The server asks them for the forecast at the arrival airport and nothing else: they get the airport&#39;s rounded position from our server, never your location, install id or anything about you. One answer serves everyone landing at the same airport.</li>
+        <li><strong>Planespotters.net</strong> gives the plane photos, by registration only (see Photos of your plane).</li>
+        <li><strong>Railway</strong> hosts the server and its database, in its EU West region in Amsterdam, the Netherlands.</li>
+      </ul>
+      <p>Railway and Google are based in the United States. Where their staff or systems can reach the data from outside the EU, the transfer is covered by the EU Standard Contractual Clauses in their data processing terms, or by the EU US Data Privacy Framework where the company is certified under it.</p>
+
+      <h2>How long it is kept</h2>
+      <ul>
+        <li>A flight you follow is deleted from the server 90 days after the flight, with its share link. Remove it in the app and it goes at once.</li>
+        <li>An install that has not been seen for 400 days, and holds no live subscription, is deleted with its trips and links.</li>
+        <li>A purchase record is deleted 400 days after the subscription ended, once no phone holds it.</li>
+        <li>The record of a flight counted on your plan is deleted after 400 days. The packs you bought, and the flights used from them, stay while you have a purchase with us, because pack flights never run out; they go with your last purchase record.</li>
+        <li>Flight data that nobody follows is deleted after 7 days. It holds no personal data.</li>
+        <li>What is on your phone stays until you remove it or uninstall the app.</li>
+      </ul>
+
+      <h2>Legal bases</h2>
+      <p>Watching your flights, sending alerts and checking your subscription: our contract with you (GDPR Art. 6(1)(b)). The install limit per address, the once per phone record of free flights and the check that a purchase belongs to its buyer: our legitimate interest in keeping the service safe from abuse (Art. 6(1)(f)).</p>
+
+      <h2>Payments</h2>
+      <p>Steward is free to download, and using it needs a subscription bought through Google Play, apart from any free flights a new phone is offered. Google handles the payment under its own privacy policy. We receive the purchase token to check the subscription, and no card details.</p>
+
+      <h2>Permissions</h2>
+      <p>Every permission Steward has, and why:</p>
+      <ul>
+        <li><strong>Internet and network state</strong>: to reach the server.</li>
+        <li><strong>Notifications</strong>: for alerts and the live update on the lock screen. On Android 16 and newer, the promoted notification permission lets the live update sit in the status bar.</li>
+        <li><strong>Alarms and reminders (exact alarms)</strong>: so check in, leave and boarding reminders come at the right minute. Asked for in the app.</li>
+        <li><strong>Run at startup</strong>: to set the reminders again after a restart or an update.</li>
+        <li><strong>Receive push messages and keep the phone awake briefly</strong>: used by Firebase to deliver an alert.</li>
+        <li><strong>Google Play billing</strong>: for the subscription.</li>
+        <li><strong>Read calendar</strong>: Find in my calendar, as above. Asked for only after you tap it.</li>
+        <li><strong>Write calendar</strong>: Keep flights in my calendar, as above. Asked for only when you turn it on.</li>
+        <li><strong>Rough location</strong>: From where I am, as above. Asked for only when you turn it on, used on the phone only.</li>
+      </ul>
+
+      <h2>This guide</h2>
+      <p>This guide uses no cookies, no analytics and no outside fonts or scripts. The guide is hosted on GitHub Pages, which keeps short server logs to run and protect the service.</p>
+
+      <h2>Children</h2>
+      <p>Steward is not directed at children.</p>
+
+      <h2 id="delete">Deleting your data</h2>
+      <p>In the app, open Settings, then <strong>Delete my data</strong>. The server erases this phone at once: its trips, seats, share links, push token and install, and the purchase record when no other phone of yours holds it, together with the packs bought on it and the flights counted. One thing waits to the end of the month: the number of flights counted on your plan this month, with the flights themselves wiped, so that erasing and buying again does not start the month afresh. It holds only Google Play's account number for the purchase and is deleted when the month is over. Then the app takes out the calendar events it wrote, clears everything on the phone and closes. There is no other waiting period and no backup copy kept by us.</p>
+      <p>Remove a single flight in the app and the server deletes it and its share link at once. If you uninstalled Steward before deleting, what the server keeps is deleted by itself 400 days after the phone was last seen; to have it deleted sooner, write to <a href="mailto:support@zanoski.com">support@zanoski.com</a> with the number and day of a flight you followed or a share link, so we can find the install.</p>
+      <p>Deleting your data does not cancel a subscription. Cancel it in Google Play, which keeps its own purchase records under its own policy.</p>
+      <p>A copy of your data: Settings, then <strong>Download my data</strong> saves everything the server keeps about your phone as a JSON file.</p>
+
+      <h2>Your rights</h2>
+      <p>Under the GDPR you can ask for a copy of your data, a correction, deletion, a limit on its use or a copy in a common file format, and you can object to processing based on legitimate interest. The copy and the deletion are in the app itself (Settings, Your data); for the rest, or if you prefer email, write to <a href="mailto:support@zanoski.com">support@zanoski.com</a> and you get an answer within one month. You can also complain to the Austrian data protection authority, Datenschutzbehörde, Barichgasse 40 to 42, 1030 Wien (<a href="https://www.dsb.gv.at">dsb.gv.at</a>), or to the authority where you live.</p>
+
+      <h2 id="support">Help and bug reports</h2>
+      <p>If you write to <a href="mailto:support@zanoski.com">support@zanoski.com</a>, your message, your address and what you send with it are kept in our mailbox (Hostinger, in the EU) for as long as we need to help you, then deleted. Bug reports and ideas on GitHub (<a href="https://zanoshky.github.io/steward-app/report.html">Report a bug</a>) are public on GitHub under your GitHub account, so leave out booking codes, boarding passes and anything else personal.</p>
+
+      <h2>Changes</h2>
+      <p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+      <h2 id="credits">Credits</h2>
+      <p>Flight data comes from <a href="https://aerodatabox.com/">AeroDataBox</a>.</p>
+      <p id="weather">Weather data comes from <a href="https://www.met.no/en">MET Norway</a> (the Norwegian Meteorological Institute) and <a href="https://open-meteo.com/">Open-Meteo</a>, both under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Steward blends their forecasts and adds its own tips; neither stands behind those tips.</p>
+      <p id="planespotters">Plane photos come from <a href="https://www.planespotters.net/">Planespotters.net</a>. Each photo belongs to its photographer, who is named under it with a link to the photo page.</p>
+      <p> The map uses <a href="https://www.naturalearthdata.com/">Natural Earth</a>, in the public domain. The type is Archivo, under the <a href="https://openfontlicense.org/">SIL Open Font License</a>; its license text ships inside the app.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about privacy: <a href="mailto:support@zanoski.com">support@zanoski.com</a></p>
