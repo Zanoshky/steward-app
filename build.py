@@ -73,7 +73,7 @@ def page(name, title, desc, body):
 page("index.html", "Home", "The user guide for Steward, the flight tracker for Android. It keeps your gate and times live on the lock screen.", f"""
     <p class="lbl">User guide</p>
     <h1>Steward</h1>
-    <p class="lede">Your flight, live on the lock screen. Steward finds your trips and keeps the gate and the times on your lock screen. It tells you the moment something changes, so you can stop checking the airline app.</p>
+    <p class="lede">Your flight, live on the lock screen. Steward finds your trips and keeps the gate and the times on your lock screen. It tells you the moment something changes. Then you can stop checking the airline app.</p>
     <p>Steward is for flights only. It has no ads, no tracking and no sign in. You need a subscription to use it. Every plan starts with 3 days free from Google Play. The <a href="cookbook.html">cookbook</a> has short recipes. The <a href="runbook.html">runbook</a> has fixes.</p>
     <div class="keys">
       <a class="key filled" href="guide.html">Read the guide</a>
@@ -139,7 +139,7 @@ page("guide.html", "Guide", "How to use Steward: Flights, how to add a flight, t
     <dl class="rows plate">
       <div><dt>Seat, Aircraft, Distance</dt><dd>These are three tiles of the same size. Tap Seat to set or change it. Tap Aircraft for the photo of that very plane from Planespotters.net. The photo shows the name of the photographer and a link to the photo page. Before the airline names the plane, the sheet says when it will. Distance is for reading.</dd></div>
       <div><dt>The plane before yours</dt><dd>From 25 hours before the flight, a row shows where your plane comes from. Tap it for Your plane, below.</dd></div>
-      <div><dt>Share, Directions, Stop following</dt><dd>Share opens Share ETA. Directions opens your maps app with the traffic right now. Stop following has a red color. The sheet asks once more before it stops. If a link is out, Stop sharing the live link shows. It ends the link at once.</dd></div>
+      <div><dt>Share, Directions, Stop following</dt><dd>Share opens Share ETA. Directions opens your maps app with the traffic right now. Stop following has a red color. The sheet asks once more before Steward stops. If a link is out, Stop sharing the live link shows. It ends the link at once.</dd></div>
       <div><dt>On the home screen</dt><dd>Before you fly, the home screen shows when to leave for the airport, then boarding, take off and landing. Each is a clock time on one timeline. It shows the weather where you land. After you land, it shows the bag belt. It shows Share arrival with Return flight. If you have a connection, it shows Next pass.</dd></div>
       <div><dt>Connections</dt><dd>If your next flight leaves from where this one lands, a Connecting flight card shows it. Tap the card to move to the next leg. If time is short, the card says Tight connection, or You may miss it.</dd></div>
       <div><dt>The live update</dt><dd>On a flight that you opened from its alert, tap Show the live update again. This brings back a live update that you swiped away.</dd></div>
@@ -150,7 +150,7 @@ page("guide.html", "Guide", "How to use Steward: Flights, how to add a flight, t
     <p>Open the flight sheet and tap the row with the plane before yours. The screen has these parts, from top to bottom:</p>
     <dl class="rows plate">
       <div><dt>How this flight usually does</dt><dd>This shows how late the flight usually leaves and lands. It shows how often the flight was on time, 15 to 30 minutes late, 30 to 60 minutes late or over an hour late. It uses the flights of the last 90 days. If there are too few flights, it says Not enough history for this flight yet.</dd></div>
-      <div><dt>Your plane</dt><dd>This shows the photo of the plane with its registration. Then it shows the type, the airline, its age, the seats and the engines. Airlines name the plane about a day before the flight. Until then, Steward shows when it starts to look.</dd></div>
+      <div><dt>Your plane</dt><dd>This shows the photo of the plane with its registration. Then it shows the type, the airline, its age, the seats and the engines. Airlines name the plane approximately a day before the flight. Until then, Steward shows when it starts to look.</dd></div>
       <div><dt>The plane before yours</dt><dd>Most delays start with the plane before yours. From 25 hours before the flight, Steward follows the plane that flies in before yours. It shows the turnaround. If the plane lands with too little time, it gives the delay risk.</dd></div>
     </dl>
 
@@ -169,7 +169,7 @@ page("guide.html", "Guide", "How to use Steward: Flights, how to add a flight, t
 
     <h2>Share ETA</h2>
     <p>Share ETA sends a short message in the language of the phone. The message reads like a boarding card. It has the route and the day, and when the flight leaves and lands. It has the status (ON TIME, LATE, IN THE AIR, LANDED or CANCELLED). It has a line that fills as the flight goes.</p>
-    <p>Under the message goes a live link for the people who pick you up. The link has a card of the route, the times and the status. Chats show the card as a preview.</p>
+    <p>The message has a live link for the people who pick you up. The link has a card of the route, the times and the status. Chats show the card as a preview.</p>
     <p>The page opens in any browser, with no app and no account. It says in one sentence where the flight is. It draws the route with the plane on it. It gives the gate and terminal, and the arrival in the time of the reader. It keeps itself up to date.</p>
     <p>The page shows the flight only, never your seat or your name. It ends a few hours after you land. In the share sheet, Tell them again when I land gives you a Send that I landed note on arrival. Stop sharing the live link, in the flight sheet, ends the link at once.</p>
 
@@ -192,7 +192,7 @@ page("guide.html", "Guide", "How to use Steward: Flights, how to add a flight, t
       <div><dt>Your trips: Alerts</dt><dd>There are four switches. Before you fly has check in, when to leave, and boarding with your pass. Changes to your flight has a new gate, delays of 15 minutes or more, and a late plane. Take off and landing has the arrival gate and your bag belt. The last switch is Live on the lock screen. Cancellations and diversions always reach you.</dd></div>
       <div><dt>Your trips: Leaving for the airport</dt><dd>Set Time to the airport and Be at the airport. From where I am uses a rough location on the day of travel. It stays on the phone.</dd></div>
       <div><dt>Your trips: Boarding pass</dt><dd>Show on the lock screen: at the airport, without an unlock.</dd></div>
-      <div><dt>Your trips: Calendar</dt><dd>Look in my calendar. Keep flights in my calendar, which writes each flight with its latest times, terminal and gate. The own event of Gmail keeps the booked times.</dd></div>
+      <div><dt>Your trips: Calendar</dt><dd>Look in my calendar. Keep flights in my calendar, which writes each flight with its latest times, terminal and gate. The event that Gmail made keeps the booked times.</dd></div>
       <div><dt>Your trips: Units</dt><dd>Temperature in °C or °F, for the weather where you land. Distance in km or mi, on each flight and in Passport. Both start from the region of your phone.</dd></div>
       <div><dt>Widgets and tiles</dt><dd>Opens a page where you add the Next flight widget to the home screen.</dd></div>
       <div><dt>Privacy</dt><dd>Promises, permissions and your data. It shows what Steward never does, and every permission it holds and why. Then it has Download my data and Delete my data.</dd></div>
@@ -218,7 +218,8 @@ page("guide.html", "Guide", "How to use Steward: Flights, how to add a flight, t
 
     <h2>Privacy</h2>
     <p>Steward has no ads, no tracking, no analytics and no sign in. To watch a flight, Steward sends its server the flight number, the day and the seat you added. It also sends a push token, so that alerts can reach your phone.</p>
-    <p>Steward reads your calendar on the phone. Only the flight number and day of a flight that you add leave the phone. Your boarding passes stay on your phone, sealed with a key that only it holds. From where I am uses a rough location on the day of travel, kept on this phone. Steward looks up a plane photo by the registration of the plane only, and only when you open it. The full <a href="privacy.html">privacy policy</a> says what Steward keeps and for how long.</p>
+    <p>Steward reads your calendar on the phone. Only the flight number and day of a flight that you add leave the phone.</p>
+    <p>Your boarding passes stay on your phone, sealed with a key that only it holds. From where I am uses a rough location on the day of travel. The location stays on this phone. Steward looks up a plane photo by the registration of the plane only, and only when you open it. The full <a href="privacy.html">privacy policy</a> says what Steward keeps and for how long.</p>
 
     <h2>Accessibility</h2>
     <p>Steward has light and dark looks, big text and TalkBack labels. Buttons are at least 48 dp. TalkBack reads travel day mode as one sentence.</p>
@@ -232,7 +233,7 @@ page("cookbook.html", "Cookbook", "Short Steward recipes: add a flight, read a b
     <p>Each recipe takes a few taps. Every recipe here needs a live subscription, except the plan recipes and the data recipes.</p>
 
     <h2>Add a flight by its number</h2>
-    <ol><li>Tap the round add button in the bar.</li><li>Pick the day from the chips above the box, or tap Later for another day.</li><li>Type the flight number, for example OU 410, and search.</li><li>Tap the flight to follow it.</li></ol>
+    <ol><li>Tap the round add button in the bar.</li><li>Pick the day from the chips above the box, or tap Later for another day.</li><li>Type the flight number, for example OU 410. Then search.</li><li>Tap the flight to follow it.</li></ol>
 
     <h2>Add the flights in your calendar</h2>
     <ol><li>Open Settings, Calendar. Turn on Look in my calendar and allow the calendar.</li><li>Open Flights. Under Found in your calendar, tap Add, or tap Not mine.</li></ol>
@@ -303,11 +304,11 @@ page("runbook.html", "Runbook", "When something in Steward goes wrong: alerts th
     <p>This page shows what you see, why it happens, and the taps that fix it. Most fixes start at the top of Settings. When Android holds something back, a Needs a fix card shows it with a Fix button. More answers are in the <a href="faq.html">questions</a>.</p>
 
     <h2>Alerts do not arrive</h2>
-    <p>One of these is true: notifications are off, an alert switch is off, the subscription has ended, or the news was already known when you added the flight.</p>
-    <ol><li>Open Settings. If a Needs a fix card shows Notifications, tap Fix and allow them.</li><li>Open the notification settings of Android for Steward. Make sure that these are not off or silent: Gate, delay and cancellation, Take off, landing and bags, and Check in, leave and boarding.</li><li>Open Settings, Alerts. Check the switch for that kind of alert.</li><li>Open Settings, Your plan. Without a live subscription, Steward gets no alerts at all, cancellations included.</li><li>Steward does not send a gate again if it was already given when you added the flight. It sends only a change. A second alert of the same kind replaces the first.</li></ol>
+    <p>Alerts do not arrive for one of these causes. Notifications are off. An alert switch is off. The subscription has ended. Or the news was already known when you added the flight.</p>
+    <ol><li>Open Settings. If a Needs a fix card shows Notifications, tap Fix and allow them.</li><li>Open the notification settings of Android for Steward. Make sure that these are not off or silent: Gate, delay and cancellation, Take off, landing and bags, and Check in, leave and boarding.</li><li>Open Settings, Alerts. Check the switch for that kind of alert.</li><li>Open Settings, Your plan. Without a live subscription, Steward gets no alerts at all. This includes cancellations.</li><li>Steward does not send a gate again if it was already given when you added the flight. It sends only a change. A second alert of the same kind replaces the first.</li></ol>
 
     <h2>The live update is not on the lock screen</h2>
-    <p>It starts 2 hours before departure, for one flight at a time. It is off, you unpinned it for that flight, or it is not allowed on the lock screen.</p>
+    <p>The live update starts 2 hours before departure, for one flight at a time. It does not show for one of these causes. The switch is off. You unpinned it for that flight. Or Android does not allow it on the lock screen.</p>
     <ol><li>Open Settings, Alerts. Turn on Live on the lock screen.</li><li>On Android 16 and newer, open Settings, Needs a fix. If it says Live updates are off for Steward, tap Fix and allow it.</li><li>If you unpinned it or swiped it away, open the flight and tap Show the live update again.</li><li>Make sure that the lock screen of the phone shows notifications.</li></ol>
 
     <h2>Leave now or boarding came a few minutes late</h2>
@@ -320,7 +321,7 @@ page("runbook.html", "Runbook", "When something in Steward goes wrong: alerts th
 
     <h2>I cannot take a screenshot of my pass</h2>
     <p>This is on purpose. The pass holds your name, booking code and barcode. The pass screen never shows in screenshots, screen recordings or recent apps.</p>
-    <ol><li>Show the pass on the phone at the gate. Or use the own pass of the airline to send it on.</li></ol>
+    <ol><li>Show the pass on the phone at the gate. Or use the pass from the airline to send it on.</li></ol>
 
     <h2>A shared pass or booking was not added</h2>
     <p>A file from another app waits for you. This way, nothing counts against your month by mistake.</p>
@@ -335,15 +336,15 @@ page("runbook.html", "Runbook", "When something in Steward goes wrong: alerts th
     <ol><li>Tap Not mine to hide it. It stays hidden for good.</li><li>Add the right flight by its number with the local departure day.</li><li>To stop calendar finds, open Settings, Calendar. Turn off Look in my calendar.</li></ol>
 
     <h2>A boarding pass will not read</h2>
-    <p>Steward could not find the barcode, or the pass is for another flight.</p>
-    <ol><li>For a picture, use a sharper screenshot of the barcode.</li><li>If Steward says the pass is for another flight, add that flight first, or open the right pass.</li><li>If the gate scanner cannot read the barcode of Steward, use the own pass of the airline.</li></ol>
+    <p>Steward cannot find the barcode, or the pass is for another flight.</p>
+    <ol><li>For a picture, use a sharper screenshot of the barcode.</li><li>If Steward says the pass is for another flight, add that flight first, or open the right pass.</li><li>If the gate scanner cannot read the barcode of Steward, use the pass from the airline.</li></ol>
 
     <h2>My trips say they are not watched</h2>
-    <p>The subscription ended or has not started. Your trips stay to read, but Steward watches nothing.</p>
+    <p>The subscription ended or has not started. Your trips stay in the app to read. Steward watches nothing.</p>
     <ol><li>Open Settings, Your plan, See plans. Subscribe again. Steward picks up where it left off.</li></ol>
 
     <h2>I paid but Steward is still locked</h2>
-    <p>One of these is true: the purchase is on another Google account, the payment is pending, or the phone has not asked Google Play yet.</p>
+    <p>One of these is true. The purchase is on another Google account. Or the payment is pending. Or the phone has not asked Google Play yet.</p>
     <ol><li>Open the Play Store. Sign in with the account that bought the plan.</li><li>Open Settings, Your plan. Tap Restore purchase.</li><li>If it says your payment is pending, Steward turns on when Google Play clears it.</li></ol>
 
     <h2>Restore purchase says no subscription</h2>
@@ -363,7 +364,7 @@ page("runbook.html", "Runbook", "When something in Steward goes wrong: alerts th
 
     <h2>Get a refund</h2>
     <p>Google Play takes the payment, so refunds follow the rules of Google Play.</p>
-    <ol><li>Ask Google Play. Open your order history at play.google.com, find the Steward order and request a refund.</li><li>If Google sends you to the developer, write to <span class="mail">{MAIL}</span> with the order number.</li><li>A refund ends the plan. A cancel does not give a refund. It keeps Steward on to the end of the time that you paid for.</li></ol>
+    <ol><li>Ask Google Play. Open your order history at play.google.com, find the Steward order and request a refund.</li><li>If Google sends you to the developer, write to <span class="mail">{MAIL}</span> with the order number.</li><li>A refund ends the plan. A cancel does not give a refund. A cancel keeps Steward on until the end of the time that you paid for.</li></ol>
 
     <h2>There is no photo of my plane</h2>
     <p>Not every plane has a photo on Planespotters.net. A plane shows only when the airline has named it, approximately a day before the flight.</p>
@@ -382,8 +383,8 @@ page("runbook.html", "Runbook", "When something in Steward goes wrong: alerts th
     <ol><li>Check Wi-Fi or mobile data. Airport Wi-Fi often needs its sign in page first. Open a browser.</li><li>If roaming is off abroad, turn on roaming for data, or join Wi-Fi.</li><li>The note goes away by itself when Steward hears from its server. Until then, check the airport screens for the gate.</li></ol>
 
     <h2>Delete my data</h2>
-    <p>Steward has no account. What its server keeps belongs to the phone the app is on.</p>
-    <ol><li>If you want a copy, open Settings, Promises, permissions and your data. Tap Download my data first.</li><li>Open Settings, Promises, permissions and your data. Tap Delete my data, then tap Delete.</li><li>If you already uninstalled Steward, read <a href="delete.html">the deletion page</a>. Or write to <span class="mail">{MAIL}</span> with the number and day of a flight that you followed.</li><li>If you delete your data, this does not cancel the subscription. Cancel it in Google Play.</li><li>One thing waits to the end of the month. This is how many flights your plan counted this month, with the flights themselves wiped. This way, an erase does not start the month afresh.</li></ol>
+    <p>Steward has no account. The server keeps data for the phone that has the app.</p>
+    <ol><li>If you want a copy, open Settings, Promises, permissions and your data. Tap Download my data first.</li><li>Open Settings, Promises, permissions and your data. Tap Delete my data, then tap Delete.</li><li>If you already uninstalled Steward, read <a href="delete.html">the deletion page</a>. Or write to <span class="mail">{MAIL}</span> with the number and day of a flight that you followed.</li><li>If you delete your data, this does not cancel the subscription. Cancel it in Google Play.</li><li>One thing waits until the end of the month. This is the number of flights that your plan counted this month. Steward wipes the flights themselves. This way, an erase does not start the month afresh.</li></ol>
     </div>
 """)
 
@@ -421,13 +422,13 @@ page("faq.html", "Questions", "Answers to common questions about Steward: the su
     <p>No. It reads the flights that Gmail put into your calendar, on the phone. If you share a booking email to Steward yourself, it finds the flight numbers and date in that text. It keeps nothing else.</p>
 
     <h2>Why does it want my location?</h2>
-    <p>It asks only if you turn on From where I am. Then Steward can say when to leave from where you are. The location is rough, it is for the day of travel, and it stays on this phone.</p>
+    <p>It asks only if you turn on From where I am. Then Steward can say when to leave from where you are. The location is rough. It is for the day of travel. It stays on this phone.</p>
 
     <h2>What happens when my subscription ends?</h2>
     <p>Your trips stay in the app as a read only list. Steward stops watching them. There are no live updates, no alerts and no new trips. If you subscribe again, Steward picks up where it left off.</p>
 
     <h2>Will I lose my boarding passes on a new phone?</h2>
-    <p>Yes. Passes live only on the phone and Steward does not back them up. Add them again on the new phone.</p>
+    <p>Yes. Passes live only on the phone. Steward does not back them up. Add them again on the new phone.</p>
 
     <h2>Can I screenshot my boarding pass?</h2>
     <p>No. Steward keeps the pass screen out of screenshots, screen recordings and recent apps, because it holds your name, booking code and barcode. Over the lock screen, only the pass for the flight you are at the airport for shows.</p>
@@ -461,8 +462,8 @@ page("report.html", "Report a bug", "How to report a Steward bug or ask for a fe
     <h1>Report a bug or ask for a feature</h1>
     <p style="margin-top:16px">Did you find something broken, or do you have an idea? Tell us on GitHub. A free GitHub account is all you need.</p>
     <div class="cards">
-      <div class="card plate"><h2 class="h3">Bug report</h2><p>Something does not work, looks wrong, or crashes.</p><a class="key filled" href="{REPO}/issues/new?template=bug_report.yml">Report a bug</a></div>
-      <div class="card plate"><h2 class="h3">Feature request</h2><p>Something that you want Steward to do.</p><a class="key tonal" href="{REPO}/issues/new?template=feature_request.yml">Ask for a feature</a></div>
+      <div class="card plate"><h2 class="h3">Bug report</h2><p>Use this when something does not work, looks wrong or crashes.</p><a class="key filled" href="{REPO}/issues/new?template=bug_report.yml">Report a bug</a></div>
+      <div class="card plate"><h2 class="h3">Feature request</h2><p>Use this when you want Steward to do something new.</p><a class="key tonal" href="{REPO}/issues/new?template=feature_request.yml">Ask for a feature</a></div>
     </div>
     </div>
     <div class="doc">
@@ -475,18 +476,18 @@ page("report.html", "Report a bug", "How to report a Steward bug or ask for a fe
 
     <h2>What helps</h2>
     <dl class="rows plate">
-      <div><dt>App version</dt><dd>Android settings, Apps, Steward.</dd></div>
-      <div><dt>Phone model and Android version</dt><dd>Android settings, About phone.</dd></div>
+      <div><dt>App version</dt><dd>Open Android settings, Apps, Steward.</dd></div>
+      <div><dt>Phone model and Android version</dt><dd>Open Android settings, About phone.</dd></div>
       <div><dt>Which screen</dt><dd>Flights, Add flight, the flight sheet, Your plane, the plane photo, the boarding pass, the live update, an alert, Passport, Settings, the plans page, or the widget.</dd></div>
-      <div><dt>The flight</dt><dd>The flight number and day, if the bug is about one flight.</dd></div>
+      <div><dt>The flight</dt><dd>Write the flight number and day, if the bug is about one flight.</dd></div>
       <div><dt>Steps</dt><dd>Write what you did, one step in each line, so that we can do the same.</dd></div>
       <div><dt>Expected and actual</dt><dd>Write what you expected, and what happened.</dd></div>
-      <div><dt>A picture or a recording</dt><dd>A screenshot or a short screen recording. Drag it into the form.</dd></div>
+      <div><dt>A picture or a recording</dt><dd>Add a screenshot or a short screen recording. Drag it into the form.</dd></div>
     </dl>
     <p style="margin-top:16px">Issues on GitHub are public. Before you attach a screenshot, crop or cover anything private. This includes your name, your seat, the barcode of a boarding pass and booking codes.</p>
 
     <h2>Other ways</h2>
-    <p>Do you have no GitHub account, or is it something private? Write to <span class="mail">{MAIL}</span> (<a href="mailto:{MAIL}">write an email</a>). In the app, open Settings, Help, Write to me.</p>
+    <p>If you have no GitHub account, or if the report is private, write to <span class="mail">{MAIL}</span> (<a href="mailto:{MAIL}">write an email</a>). In the app, open Settings, Help, Write to me.</p>
     </div>
 """)
 

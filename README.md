@@ -13,7 +13,9 @@
   <a href="https://github.com/Zanoshky/steward-app/issues/new/choose"><b>Report a bug</b></a>
 </p>
 
-This repo is the public home for Steward users. It has the user guide, bug reports and feature requests. The app itself is not open source. Its code is not here.
+This repo is the public home for Steward users. It has the user guide, bug reports and feature requests.
+
+The app itself is not open source. The code of the app is not here.
 
 ## Quick start
 
@@ -39,9 +41,9 @@ These are the listed prices in US dollars. Before you pay, Google Play shows you
 | Page | What is in it |
 | --- | --- |
 | [Guide](https://zanoshky.github.io/steward-app/guide.html) | Flights, how to add a flight, the flight screen, the live update, alerts, the boarding pass, Share ETA, Passport, Settings and the subscription |
-| [Cookbook](https://zanoshky.github.io/steward-app/cookbook.html) | Short recipes, a few taps each |
-| [Runbook](https://zanoshky.github.io/steward-app/runbook.html) | What you see, why it happens, and the taps that fix it |
-| [Questions](https://zanoshky.github.io/steward-app/faq.html) | Answers to common questions |
+| [Cookbook](https://zanoshky.github.io/steward-app/cookbook.html) | Short recipes. Each recipe takes a few taps. |
+| [Runbook](https://zanoshky.github.io/steward-app/runbook.html) | This page shows what you see, why it happens and the taps that fix it |
+| [Questions](https://zanoshky.github.io/steward-app/faq.html) | Answers to common questions about Steward |
 | [Report a bug](https://zanoshky.github.io/steward-app/report.html) | What to put in a good report |
 
 The guide pages are plain HTML in [docs](docs). The command `python3 build.py` builds them.
@@ -52,7 +54,7 @@ The guide pages are plain HTML in [docs](docs). The command `python3 build.py` b
 2. Otherwise open a [bug report](https://github.com/Zanoshky/steward-app/issues/new?template=bug_report.yml) or a [feature request](https://github.com/Zanoshky/steward-app/issues/new?template=feature_request.yml).
 3. Add your app version, phone model and Android version. Add a screenshot if you can. Crop out anything private first, for example your name, seat and boarding pass barcode. Issues are public.
 
-Do you prefer email? Write to support@zanoski.com.
+If you prefer email, write to support@zanoski.com.
 
 ## License
 
