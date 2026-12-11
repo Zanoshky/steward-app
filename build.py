@@ -185,6 +185,7 @@ page("guide.html", "Guide", "How to use Steward: Flights, how to add a flight, t
     <p><strong>New in 1.43:</strong> Settings is tidier. About and Widgets and tiles have pages of their own. Privacy, Help and About are at the end.</p>
     <p><strong>New in 1.45:</strong> Text sizes are simpler and easier to read.</p>
     <p><strong>New in 1.49:</strong> Language names fit their tiles and never break inside a word.</p>
+    <p><strong>New in 1.54:</strong> Units follow the region of your phone, not the language of the app. If you pick another app language, Temperature and Distance stay as they were.</p>
     <dl class="rows plate">
       <div><dt>Needs a fix</dt><dd>This shows only when Android holds something back. Each item has a Fix button: Notifications, Live updates on the lock screen (Android 16 and newer) and Exact timing (Android 12 and newer). When all is on, the list starts with Look.</dd></div>
       <div><dt>Look</dt><dd>Pick Match the phone, Dark or Light. Dark is a calm graphite, with blue for what you can tap.</dd></div>
