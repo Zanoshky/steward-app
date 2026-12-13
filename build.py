@@ -211,7 +211,7 @@ page("guide.html", "Guide", "How to use Steward: Flights, how to add a flight, t
     <dl class="rows plate">
       <div><dt>Steward</dt><dd>10 flights a month. 4.99 a month or 29.99 a year.</dd></div>
       <div><dt>Pro</dt><dd>30 flights a month. 9.99 a month or 59.99 a year.</dd></div>
-      <div><dt>Unlimited</dt><dd>Unlimited flights. 19.99 a month or 99.99 a year. It is for personal and family use, with approximately 200 trips followed at once.</dd></div>
+      <div><dt>Unlimited</dt><dd>Unlimited flights. 19.99 a month or 99.99 a year. It is for personal and family use, with approximately 200 trips followed at once or 100 new flights a month.</dd></div>
     </dl>
     <p style="margin-top:12px">Prices are the listed ones in US dollars. Before you pay, Google Play shows your own price. New subscribers get 3 days free, one trial for each Google account. After the trial, the subscription starts unless you cancel in Google Play before the trial ends.</p>
     <p>A flight counts when you follow it. A connection on the same trip is free. This is a flight that leaves from where your last one landed, within 24 hours. A flight that another of your phones already follows is also free. If you remove a flight within an hour, Steward gives it back. The count starts again on the 1st.</p>
