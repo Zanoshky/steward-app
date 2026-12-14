@@ -397,7 +397,7 @@ mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewB
     <h1>How Steward works</h1>
 
     <h2>The first start</h2>
-    <p>Steward runs on Android 10 or newer. It has no account and no sign in. A paid flight data service watches every trip you follow, live. Because of this, you need a subscription to use Steward. There is no free version and there are no ads. New subscribers get 3 days free through Google Play.</p>
+    <p>Steward runs on Android 10 or newer. It has no account and no sign in. A paid flight data service watches every trip you follow, live. Because of this, you need a subscription or a flight pack to use Steward. There is no free version and there are no ads. New subscribers get 3 days free through Google Play.</p>
     <p>Steward asks for notifications, so that alerts can reach you. It asks for other permissions only when you turn on the thing that needs them. It asks for the calendar for Look in my calendar. It asks for a rough location for From where I am.</p>
 
     <h2>One screen</h2>
@@ -411,7 +411,7 @@ mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewB
       <div><dt>Found in your calendar</dt><dd>If Look in my calendar is on, the flights that Gmail put in your calendar wait here. Tap Add to add a flight. Tap Not mine to hide it.</dd></div>
       <div><dt>Travel day</dt><dd>On the day you fly, the next flight fills the top in big type. It shows the gate (or Gate soon), when the flight leaves and the time to go. It has Boarding pass and Share ETA buttons.</dd></div>
       <div><dt>Get gate and delay alerts</dt><dd>This card shows when notifications are off. Tap Turn on to fix it.</dd></div>
-      <div><dt>Your trips are not watched</dt><dd>If you have no live subscription, your trips stay here to read. Tap See plans to start or restart a subscription.</dd></div>
+      <div><dt>Your trips are not watched</dt><dd>If you have no live subscription and no pack flights, your trips stay here to read. Tap See plans to start or restart a subscription, or buy a flight pack.</dd></div>
     </dl>
 
     <h2>Add a flight</h2>
@@ -475,6 +475,7 @@ mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewB
     <p><strong>New in 1.45:</strong> Text sizes are simpler and easier to read.</p>
     <p><strong>New in 1.49:</strong> Language names fit their tiles and never break inside a word.</p>
     <p><strong>New in 1.54:</strong> Units follow the region of your phone, not the language of the app. If you pick another app language, Temperature and Distance stay as they were.</p>
+    <p><strong>New in 1.55:</strong> You can now buy flight packs in Google Play: 3 flights, 5 flights or 10 flights. A pack works with or without a plan. Pack flights never run out. With no plan, a pack turns Steward on for this phone.</p>
     <dl class="rows plate">
       <div><dt>Needs a fix</dt><dd>This shows only when Android holds something back. Each item has a Fix button: Notifications, Live updates on the lock screen (Android 16 and newer) and Exact timing (Android 12 and newer). When all is on, the list starts with Look.</dd></div>
       <div><dt>Look</dt><dd>Pick Match the phone, Dark or Light. Dark is a calm graphite, with blue for what you can tap.</dd></div>
@@ -486,7 +487,7 @@ mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewB
       <div><dt>Your trips: Units</dt><dd>Temperature in °C or °F, for the weather where you land. Distance in km or mi, on each flight and in Passport. Both start from the region of your phone.</dd></div>
       <div><dt>Widgets and tiles</dt><dd>Opens a page where you add the Next flight widget to the home screen.</dd></div>
       <div><dt>Privacy</dt><dd>Promises, permissions and your data. It shows what Steward never does, and every permission it holds and why. Then it has Download my data and Delete my data.</dd></div>
-      <div><dt>Plan</dt><dd>It shows your plan, when it renews or ends, and the flights left this month. It has Change, 10 more flights, Manage subscription and Restore purchase. If you have no plan, it has Start your subscription. It has Access code for a code from Steward support.</dd></div>
+      <div><dt>Plan</dt><dd>It shows your plan, when it renews or ends, and the flights left this month. It has Change, Flight packs, Manage subscription and Restore purchase. If you have no plan, it has Start your subscription. It has Access code for a code from Steward support.</dd></div>
       <div><dt>Help</dt><dd>User guide, this guide. Report a bug or ask for a feature, on GitHub. Privacy policy.</dd></div>
       <div><dt>About</dt><dd>The last row. It opens a page with the version and Terms. It shows where the weather and the aircraft photos come from.</dd></div>
     </dl>
@@ -496,7 +497,7 @@ mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewB
     <p>If the phone is offline, or Steward cannot reach its server, a red note stays at the top of every screen with times. The note says since when: "No connection since 14:05. Check the airport screens." The note goes away by itself when Steward hears from its server again.</p>
 
     <h2>The subscription</h2>
-    <p>Steward is free to download. You need a subscription to use it. Every plan has every feature and covers every phone you have. Plans differ only in the number of flights you follow each month.</p>
+    <p>Steward is free to download. You need a subscription or a flight pack to use it. Every plan has every feature and covers every phone you have. Plans differ only in the number of flights you follow each month.</p>
     <dl class="rows plate">
       <div><dt>Steward</dt><dd>10 flights a month. 4.99 a month or 29.99 a year.</dd></div>
       <div><dt>Pro</dt><dd>30 flights a month. 9.99 a month or 59.99 a year.</dd></div>
@@ -504,7 +505,7 @@ mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewB
     </dl>
     <p style="margin-top:12px">Prices are the listed ones in US dollars. Before you pay, Google Play shows your own price. New subscribers get 3 days free, one trial for each Google account. After the trial, the subscription starts unless you cancel in Google Play before the trial ends.</p>
     <p>A flight counts when you follow it. A connection on the same trip is free. This is a flight that leaves from where your last one landed, within 24 hours. A flight that another of your phones already follows is also free. If you remove a flight within an hour, Steward gives it back. The count starts again on the 1st.</p>
-    <p>On Steward and Pro, 10 more flights cost 1.99 and never run out. If the subscription ends, your trips stay in the app as a read only list.</p>
+    <p>Flight packs are one time buys in Google Play: 3 flights for 1.99, 5 flights for 2.69 and 10 flights for 4.99, or the price that Google Play shows in your country. You can buy a pack with or without a plan. Pack flights never run out. Without a plan, a pack turns Steward on for this phone with every feature. Each flight that you add uses one pack flight. With a plan, Steward uses the flights of the month first, then pack flights. When pack flights are used up, Steward watches the flights that you already added until they land. It stops at most 2 days after the last one leaves. Then your trips stay in the app as a read only list. If a subscription ends and no pack flights are left, your trips also stay as a read only list.</p>
 
     <h2>Privacy</h2>
     <p>Steward has no ads, no tracking, no analytics and no sign in. To watch a flight, Steward sends its server the flight number, the day and the seat you added. It also sends a push token, so that alerts can reach your phone.</p>

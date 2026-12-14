@@ -74,7 +74,7 @@ page("index.html", "Home", "The user guide for Steward, the flight tracker for A
     <p class="lbl">User guide</p>
     <h1>Steward</h1>
     <p class="lede">Your flight, live on the lock screen. Steward finds your trips and keeps the gate and the times on your lock screen. It tells you the moment something changes. Then you can stop checking the airline app.</p>
-    <p>Steward is for flights only. It has no ads, no tracking and no sign in. You need a subscription to use it. Every plan starts with 3 days free from Google Play. The <a href="cookbook.html">cookbook</a> has short recipes. The <a href="runbook.html">runbook</a> has fixes.</p>
+    <p>Steward is for flights only. It has no ads, no tracking and no sign in. You need a subscription or a flight pack to use it. Every plan starts with 3 days free from Google Play. The <a href="cookbook.html">cookbook</a> has short recipes. The <a href="runbook.html">runbook</a> has fixes.</p>
     <div class="keys">
       <a class="key filled" href="guide.html">Read the guide</a>
       <a class="key tonal" href="report.html">Report a bug or ask for a feature</a>
@@ -108,7 +108,7 @@ page("guide.html", "Guide", "How to use Steward: Flights, how to add a flight, t
     <h1>How Steward works</h1>
 
     <h2>The first start</h2>
-    <p>Steward runs on Android 10 or newer. It has no account and no sign in. A paid flight data service watches every trip you follow, live. Because of this, you need a subscription to use Steward. There is no free version and there are no ads. New subscribers get 3 days free through Google Play.</p>
+    <p>Steward runs on Android 10 or newer. It has no account and no sign in. A paid flight data service watches every trip you follow, live. Because of this, you need a subscription or a flight pack to use Steward. There is no free version and there are no ads. New subscribers get 3 days free through Google Play.</p>
     <p>Steward asks for notifications, so that alerts can reach you. It asks for other permissions only when you turn on the thing that needs them. It asks for the calendar for Look in my calendar. It asks for a rough location for From where I am.</p>
 
     <h2>One screen</h2>
@@ -122,7 +122,7 @@ page("guide.html", "Guide", "How to use Steward: Flights, how to add a flight, t
       <div><dt>Found in your calendar</dt><dd>If Look in my calendar is on, the flights that Gmail put in your calendar wait here. Tap Add to add a flight. Tap Not mine to hide it.</dd></div>
       <div><dt>Travel day</dt><dd>On the day you fly, the next flight fills the top in big type. It shows the gate (or Gate soon), when the flight leaves and the time to go. It has Boarding pass and Share ETA buttons.</dd></div>
       <div><dt>Get gate and delay alerts</dt><dd>This card shows when notifications are off. Tap Turn on to fix it.</dd></div>
-      <div><dt>Your trips are not watched</dt><dd>If you have no live subscription, your trips stay here to read. Tap See plans to start or restart a subscription.</dd></div>
+      <div><dt>Your trips are not watched</dt><dd>If you have no live subscription and no pack flights, your trips stay here to read. Tap See plans to start or restart a subscription, or buy a flight pack.</dd></div>
     </dl>
 
     <h2>Add a flight</h2>
@@ -186,6 +186,7 @@ page("guide.html", "Guide", "How to use Steward: Flights, how to add a flight, t
     <p><strong>New in 1.45:</strong> Text sizes are simpler and easier to read.</p>
     <p><strong>New in 1.49:</strong> Language names fit their tiles and never break inside a word.</p>
     <p><strong>New in 1.54:</strong> Units follow the region of your phone, not the language of the app. If you pick another app language, Temperature and Distance stay as they were.</p>
+    <p><strong>New in 1.55:</strong> You can now buy flight packs in Google Play: 3 flights, 5 flights or 10 flights. A pack works with or without a plan. Pack flights never run out. With no plan, a pack turns Steward on for this phone.</p>
     <dl class="rows plate">
       <div><dt>Needs a fix</dt><dd>This shows only when Android holds something back. Each item has a Fix button: Notifications, Live updates on the lock screen (Android 16 and newer) and Exact timing (Android 12 and newer). When all is on, the list starts with Look.</dd></div>
       <div><dt>Look</dt><dd>Pick Match the phone, Dark or Light. Dark is a calm graphite, with blue for what you can tap.</dd></div>
@@ -197,7 +198,7 @@ page("guide.html", "Guide", "How to use Steward: Flights, how to add a flight, t
       <div><dt>Your trips: Units</dt><dd>Temperature in °C or °F, for the weather where you land. Distance in km or mi, on each flight and in Passport. Both start from the region of your phone.</dd></div>
       <div><dt>Widgets and tiles</dt><dd>Opens a page where you add the Next flight widget to the home screen.</dd></div>
       <div><dt>Privacy</dt><dd>Promises, permissions and your data. It shows what Steward never does, and every permission it holds and why. Then it has Download my data and Delete my data.</dd></div>
-      <div><dt>Plan</dt><dd>It shows your plan, when it renews or ends, and the flights left this month. It has Change, 10 more flights, Manage subscription and Restore purchase. If you have no plan, it has Start your subscription. It has Access code for a code from Steward support.</dd></div>
+      <div><dt>Plan</dt><dd>It shows your plan, when it renews or ends, and the flights left this month. It has Change, Flight packs, Manage subscription and Restore purchase. If you have no plan, it has Start your subscription. It has Access code for a code from Steward support.</dd></div>
       <div><dt>Help</dt><dd>User guide, this guide. Report a bug or ask for a feature, on GitHub. Privacy policy.</dd></div>
       <div><dt>About</dt><dd>The last row. It opens a page with the version and Terms. It shows where the weather and the aircraft photos come from.</dd></div>
     </dl>
@@ -207,7 +208,7 @@ page("guide.html", "Guide", "How to use Steward: Flights, how to add a flight, t
     <p>If the phone is offline, or Steward cannot reach its server, a red note stays at the top of every screen with times. The note says since when: "No connection since 14:05. Check the airport screens." The note goes away by itself when Steward hears from its server again.</p>
 
     <h2>The subscription</h2>
-    <p>Steward is free to download. You need a subscription to use it. Every plan has every feature and covers every phone you have. Plans differ only in the number of flights you follow each month.</p>
+    <p>Steward is free to download. You need a subscription or a flight pack to use it. Every plan has every feature and covers every phone you have. Plans differ only in the number of flights you follow each month.</p>
     <dl class="rows plate">
       <div><dt>Steward</dt><dd>10 flights a month. 4.99 a month or 29.99 a year.</dd></div>
       <div><dt>Pro</dt><dd>30 flights a month. 9.99 a month or 59.99 a year.</dd></div>
@@ -215,7 +216,7 @@ page("guide.html", "Guide", "How to use Steward: Flights, how to add a flight, t
     </dl>
     <p style="margin-top:12px">Prices are the listed ones in US dollars. Before you pay, Google Play shows your own price. New subscribers get 3 days free, one trial for each Google account. After the trial, the subscription starts unless you cancel in Google Play before the trial ends.</p>
     <p>A flight counts when you follow it. A connection on the same trip is free. This is a flight that leaves from where your last one landed, within 24 hours. A flight that another of your phones already follows is also free. If you remove a flight within an hour, Steward gives it back. The count starts again on the 1st.</p>
-    <p>On Steward and Pro, 10 more flights cost 1.99 and never run out. If the subscription ends, your trips stay in the app as a read only list.</p>
+    <p>Flight packs are one time buys in Google Play: 3 flights for 1.99, 5 flights for 2.69 and 10 flights for 4.99, or the price that Google Play shows in your country. You can buy a pack with or without a plan. Pack flights never run out. Without a plan, a pack turns Steward on for this phone with every feature. Each flight that you add uses one pack flight. With a plan, Steward uses the flights of the month first, then pack flights. When pack flights are used up, Steward watches the flights that you already added until they land. It stops at most 2 days after the last one leaves. Then your trips stay in the app as a read only list. If a subscription ends and no pack flights are left, your trips also stay as a read only list.</p>
 
     <h2>Privacy</h2>
     <p>Steward has no ads, no tracking, no analytics and no sign in. To watch a flight, Steward sends its server the flight number, the day and the seat you added. It also sends a push token, so that alerts can reach your phone.</p>
@@ -294,7 +295,7 @@ page("cookbook.html", "Cookbook", "Short Steward recipes: add a flight, read a b
     <ol><li>Open Settings, Promises, permissions and your data. Tap Download my data.</li><li>Pick where to save the file. It is a JSON file.</li></ol>
 
     <h2>Delete your data</h2>
-    <ol><li>Open Settings, Promises, permissions and your data. Tap Delete my data.</li><li>Tap Delete. Steward erases this phone from its server and removes the calendar events that it wrote. Then it clears the phone and closes.</li><li>This does not cancel your subscription. Cancel it in Google Play.</li></ol>
+    <ol><li>Open Settings, Promises, permissions and your data. Tap Delete my data.</li><li>Tap Delete. Steward erases this phone from its server and removes the calendar events that it wrote. Then it clears the phone and closes.</li><li>This does not cancel your subscription. Cancel it in Google Play.</li><li>Packs that you bought with no plan stay with the record of this phone, so that you do not lose paid flights. That record holds no flight names.</li></ol>
     </div>
 """)
 
@@ -349,12 +350,12 @@ page("runbook.html", "Runbook", "When something in Steward goes wrong: alerts th
     <ol><li>Open the Play Store. Sign in with the account that bought the plan.</li><li>Open Settings, Your plan. Tap Restore purchase.</li><li>If it says your payment is pending, Steward turns on when Google Play clears it.</li></ol>
 
     <h2>Restore purchase says no subscription</h2>
-    <p>The Google account on this phone has no Steward plan. A plan that you bought with another account restores from that account.</p>
+    <p>The Google account on this phone has no Steward plan. A plan that you bought with another account restores from that account. Pack flights that you bought with no plan belong to the phone. They come back after a reinstall on the same phone. They do not come to a new phone. Write to support@zanoski.com for help.</p>
     <ol><li>Switch the Play Store to the account that bought the plan. Then tap Restore purchase again.</li></ol>
 
     <h2>It says this month's flights are used</h2>
     <p>Steward follows 10 new flights a month. Pro follows 30. Unlimited has no count. Connections on the same trip are free. Flights that another of your phones already follows are also free.</p>
-    <ol><li>Tap 10 more flights for 1.99. Pack flights never run out.</li><li>Or tap See plans and move up a plan.</li><li>Or wait for the 1st, when the count starts again. Steward already gave back a flight that you removed within an hour.</li></ol>
+    <ol><li>Tap Flight packs and buy 3, 5 or 10 flights. Pack flights never run out.</li><li>Or tap See plans and move up a plan.</li><li>Or wait for the 1st, when the count starts again. Steward already gave back a flight that you removed within an hour.</li></ol>
 
     <h2>The subscription will not start</h2>
     <p>Google Play is not set up on this phone, Google Play is not reachable, or the phone is offline.</p>
@@ -395,7 +396,7 @@ page("faq.html", "Questions", "Answers to common questions about Steward: the su
     <h1>Questions and fixes</h1>
 
     <h2>Why is there no free version?</h2>
-    <p>A paid flight data service watches every trip you follow, live, around the clock. Because of this, Steward is free to download, but you need a subscription to use it. There are no ads.</p>
+    <p>A paid flight data service watches every trip you follow, live, around the clock. Because of this, Steward is free to download, but you need a subscription or a flight pack to use it. There are no ads.</p>
 
     <h2>How does the free trial work?</h2>
     <p>New subscribers get 3 days free through Google Play, one trial for each Google account. If you do not cancel in Google Play before the 3 days end, the subscription starts and Google Play charges you.</p>
@@ -408,13 +409,16 @@ page("faq.html", "Questions", "Answers to common questions about Steward: the su
     <p>A connection on the same trip is free. This is a flight that leaves from the airport where your last one landed, within 24 hours. It does not fly back to where that one left from. A flight that another of your phones already follows is also free. If you remove a flight within an hour, Steward gives it back. The count starts again on the 1st of each month.</p>
 
     <h2>What if I run out in a busy month?</h2>
-    <p>On Steward and Pro, tap 10 more flights for 1.99. Steward uses them only after the flights of the month. They never run out. Or move up a plan.</p>
+    <p>Buy a flight pack: 3 flights for 1.99, 5 for 2.69 or 10 for 4.99. Steward uses pack flights only after the flights of the month. They never run out. Or move up a plan.</p>
+
+    <h2>Can I use Steward with flight packs and no plan?</h2>
+    <p>Yes. A pack turns Steward on for this phone with every feature. Each flight that you add uses one pack flight. When they are used up, Steward watches the flights that you already added until they land. Then your trips stay as a read only list. Pack flights belong to the phone. A reinstall on the same phone keeps them. A new phone does not get them. Write to support@zanoski.com for help. If this phone buys a plan, its pack flights move onto the plan. If the plan ends for good, they move back to the phone.</p>
 
     <h2>Does Steward track trains?</h2>
     <p>Not in this version. Steward follows flights.</p>
 
     <h2>Do I need an account?</h2>
-    <p>No. There is no sign in and no email. The subscription belongs to the Google account that bought it.</p>
+    <p>No. There is no sign in and no email. The subscription belongs to the Google account that bought it. Pack flights bought with no plan belong to the phone.</p>
 
     <h2>What leaves my phone?</h2>
     <p>The flight number, the day and the seat you added leave the phone. A push token also leaves it, so that alerts can reach you. Steward reads your calendar on the phone. Only the flight number and day of a flight that you add leave it. Your boarding passes stay on your phone, sealed. See the <a href="privacy.html">privacy policy</a>.</p>

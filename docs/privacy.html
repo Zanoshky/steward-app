@@ -395,7 +395,7 @@ mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewB
     <h1>Privacy policy</h1>
     <p class="lede">This page shows what stays on your phone and what goes to the server. It shows who helps to run Steward and how long the data stays.</p>
     <div class="doc">
-<p class="meta">Last updated 11 November 2026</p>
+<p class="meta">Last updated 14 December 2026</p>
       <p>Steward: Live Flight Tracker is an Android app. Marko Zanoski made it. The app watches the flights that you follow. It tells you when something changes. To do this, it needs a small server of its own.</p>
       <p>This page shows what stays on your phone. It shows what goes to that server. It shows who helps to run the server. It shows how long the data stays.</p>
 
@@ -436,9 +436,9 @@ mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewB
           <tr><td>When you open a photo of your plane: the registration of the plane. An example is D-AIMA</td><td>The server finds a photo of that plane. The registration names the aircraft, never you.</td></tr>
           <tr><td>The route and times of flights. People follow or look up these flights</td><td>Steward shows this data on the Sky tab to every user. It shows a route with its take off and landing times. It shows no flight number, no airline and nothing that says who follows the flight. It shows a route only from 30 days before take off to 7 days after landing.</td></tr>
           <tr><td>The Google Play purchase token and the plan. Also a random account number that your phone makes. Google Play calls it the obfuscated account id</td><td>The server checks your subscription with Google Play. The server keeps a purchase tied to the buyer.</td></tr>
-          <tr><td>When you buy 10 more flights: the Google Play purchase token of the pack</td><td>The server checks the pack with Google Play. Then it adds the flights of the pack to your plan.</td></tr>
+          <tr><td>When you buy a flight pack, with or without a plan: the Google Play purchase token of the pack</td><td>The server checks the pack with Google Play. Then it adds the flights of the pack to your plan, or to this phone if you have no plan.</td></tr>
           <tr><td>When you use an access code from us: a record that this phone used the code. The record also has the plan and its end date. The server keeps the code itself only in scrambled form</td><td>The server gives that phone the plan for the days that the code covers. The server stops anyone from using one code more often than it allows.</td></tr>
-          <tr><td>When this phone gets free flights: a record. Its name is a scrambled form of the device hash. It holds how many free flights the phone used. It holds which flights, until the flights end</td><td>The server gives the free flights once for each phone. This record stays after Delete my data. So an erase does not give the free flights out again. The record holds no flight, name or account. It holds only the scrambled phone and a number. The server deletes it approximately 400 days after the last free flight.</td></tr>
+          <tr><td>When this phone gets free flights or buys packs with no plan: a record. Its name is a scrambled form of the device hash. It holds how many free flights the phone used, and the count of packs bought and pack flights used. It holds which flights, until the flights end</td><td>The server gives the free flights once for each phone. This record stays after Delete my data. So an erase does not give the free flights out again, and you do not lose paid pack flights. The record holds no flight, name or account. It holds only the scrambled phone and numbers. The server deletes it approximately 400 days after the last flight, once no flights are left.</td></tr>
         </tbody>
       </table>
       </div>
@@ -467,7 +467,7 @@ mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewB
       <ul>
         <li><strong>AeroDataBox</strong> gives the flight data. The server asks it about a flight by its number and day. It asks about the aircraft that flies the flight. It asks to be told when flights with that number change.</p><p>AeroDataBox gets nothing about you. It gets no install id, no seat and no push token. One request serves everyone who follows the same flight.</li>
         <li><strong>Google Firebase Cloud Messaging</strong> carries the alerts to your phone. It receives your push token and the flight news of the alert. It never receives your seat. Steward uses only this part of Firebase. It does not use Firebase Analytics or Crashlytics.</li>
-        <li><strong>Google Play</strong> takes the payment. The server checks your purchase token with Google Play. Google Play tells the server when a subscription renews, ends or gets a refund.</li>
+        <li><strong>Google Play</strong> takes the payment. The server checks your purchase token with Google Play. Google Play tells the server when a subscription renews, ends or gets a refund. It also tells the server when a pack gets a refund.</li>
         <li><strong>MET Norway</strong> (the Norwegian Meteorological Institute) and <strong>Open-Meteo</strong> give the weather forecast. The server asks them for the forecast at the arrival airport. It asks for nothing else. They get the rounded position of the airport from our server. They never get your location, install id or anything about you. One answer serves everyone who lands at the same airport.</li>
         <li><strong>Planespotters.net</strong> gives the plane photos, by registration only (see Photos of your plane).</li>
         <li><strong>Railway</strong> hosts the server and its database. It hosts them in its EU West region in Amsterdam, the Netherlands.</li>
@@ -479,6 +479,7 @@ mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewB
         <li>The server deletes a flight that you follow 90 days after the flight. It deletes the share link with it. If you remove the flight in the app, the server deletes it at once.</li>
         <li>The server deletes an install that nobody has seen for 400 days. It also deletes an install that holds no live subscription. Its trips and links go with it.</li>
         <li>The server deletes a purchase record 400 days after the subscription ended. It does so when no phone holds the record.</li>
+        <li>The server deletes the phone record of packs bought with no plan approximately 400 days after the last flight, once no flights are left.</li>
         <li>The server deletes the record of a flight counted on your plan after 400 days. The packs that you bought stay while you have a purchase with us. The flights used from them stay too. Pack flights never run out. The packs go with your last purchase record.</li>
         <li>The server deletes flight data that nobody follows after 7 days. This data holds no personal data.</li>
         <li>Data on your phone stays until you remove it or uninstall the app.</li>
@@ -489,7 +490,7 @@ mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewB
       <p>The first job is the install limit for each address. The second job is the record of free flights, once for each phone. The third job is the check that a purchase belongs to its buyer. This interest keeps the service safe from abuse (Art. 6(1)(f)).</p>
 
       <h2>Payments</h2>
-      <p>Steward is free to download. To use it, you need a subscription that you buy through Google Play. A new phone can also get free flights. Google handles the payment under its own privacy policy. We receive the purchase token to check the subscription. We receive no card details.</p>
+      <p>Steward is free to download. To use it, you need a subscription or a flight pack that you buy through Google Play. A new phone can also get free flights. Google handles the payment under its own privacy policy. We receive the purchase token to check the subscription or the pack. We receive no card details.</p>
 
       <h2>Permissions</h2>
       <p>These are the permissions that Steward has, and why:</p>
@@ -499,7 +500,7 @@ mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewB
         <li><strong>Alarms and reminders (exact alarms)</strong>: With this permission, the reminders for check in, leave and boarding come at the right minute. The app asks for it.</li>
         <li><strong>Run at startup</strong>: The app sets the reminders again after a restart or an update.</li>
         <li><strong>Receive push messages and keep the phone awake briefly</strong>: Firebase uses them to deliver an alert.</li>
-        <li><strong>Google Play billing</strong>: The app uses it for the subscription.</li>
+        <li><strong>Google Play billing</strong>: The app uses it for the subscription and for flight packs.</li>
         <li><strong>Read calendar</strong>: The app uses it for Find in my calendar, as above. The app asks only after you tap Find in my calendar.</li>
         <li><strong>Write calendar</strong>: The app uses it for Keep flights in my calendar, as above. The app asks only when you turn it on.</li>
         <li><strong>Rough location</strong>: The app uses it for From where I am, as above. The app asks only when you turn it on. The app uses the location on the phone only.</li>
@@ -512,7 +513,7 @@ mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewB
       <p>Steward is not directed at children.</p>
 
       <h2 id="delete">Deleting your data</h2>
-      <p>In the app, open Settings. Then tap <strong>Delete my data</strong>. The server erases this phone at once. It erases the trips, seats, share links, push token and install. It erases the purchase record too, when no other phone of yours holds it. It also erases the packs bought on this phone and the flights counted.</p>
+      <p>In the app, open Settings. Then tap <strong>Delete my data</strong>. The server erases this phone at once. It erases the trips, seats, share links, push token and install. It erases the purchase record too, when no other phone of yours holds it. It also erases the packs bought on a plan and the flights counted. Packs bought with no plan stay with the phone record below, so that paid flights are not lost.</p>
       <p>One thing waits until the end of the month. This is the number of flights counted on your plan this month. The server wipes the flights themselves. This stops an erase and a new purchase from starting the month afresh. The number holds only the Google Play account number for the purchase. The server deletes it when the month is over.</p>
       <p>Then the app removes the calendar events that it wrote. It clears everything on the phone and closes. No other waiting period applies. We keep no backup copy.</p>
       <p>To remove a single flight, use the app. The server deletes the flight and its share link at once. If you uninstalled Steward before you deleted your data, the server deletes what it keeps 400 days after it last saw the phone. To delete it sooner, write to <a href="mailto:support@zanoski.com">support@zanoski.com</a>. Include the number and day of a flight that you followed, or a share link. We use them to find the install.</p>
