@@ -187,6 +187,7 @@ page("guide.html", "Guide", "How to use Steward: Flights, how to add a flight, t
     <p><strong>New in 1.49:</strong> Language names fit their tiles and never break inside a word.</p>
     <p><strong>New in 1.54:</strong> Units follow the region of your phone, not the language of the app. If you pick another app language, Temperature and Distance stay as they were.</p>
     <p><strong>New in 1.55:</strong> You can now buy flight packs in Google Play: 3 flights, 5 flights or 10 flights. A pack works with or without a plan. Pack flights never run out. With no plan, a pack turns Steward on for this phone.</p>
+    <p><strong>New in 1.57:</strong> Animations rest when idle. The glow on a flight line breathes 3 times, then stops. Loading marks pause when the app is hidden. This saves battery. More apps is one row in Settings. It opens the list on its own page.</p>
     <dl class="rows plate">
       <div><dt>Needs a fix</dt><dd>This shows only when Android holds something back. Each item has a Fix button: Notifications, Live updates on the lock screen (Android 16 and newer) and Exact timing (Android 12 and newer). When all is on, the list starts with Look.</dd></div>
       <div><dt>Look</dt><dd>Pick Match the phone, Dark or Light. Dark is a calm graphite, with blue for what you can tap.</dd></div>
@@ -200,6 +201,7 @@ page("guide.html", "Guide", "How to use Steward: Flights, how to add a flight, t
       <div><dt>Privacy</dt><dd>Promises, permissions and your data. It shows what Steward never does, and every permission it holds and why. Then it has Download my data and Delete my data.</dd></div>
       <div><dt>Plan</dt><dd>It shows your plan, when it renews or ends, and the flights left this month. It has Change, Flight packs, Manage subscription and Restore purchase. If you have no plan, it has Start your subscription. It has Access code for a code from Steward support.</dd></div>
       <div><dt>Help</dt><dd>User guide, this guide. Report a bug or ask for a feature, on GitHub. Privacy policy.</dd></div>
+      <div><dt>More apps</dt><dd>One row, Other apps by Zanoshky. It opens a page that lists our other apps.</dd></div>
       <div><dt>About</dt><dd>The last row. It opens a page with the version and Terms. It shows where the weather and the aircraft photos come from.</dd></div>
     </dl>
 
