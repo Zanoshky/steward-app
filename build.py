@@ -189,6 +189,7 @@ page("guide.html", "Guide", "How to use Steward: Flights, how to add a flight, t
     <p><strong>New in 1.55:</strong> You can now buy flight packs in Google Play: 3 flights, 5 flights or 10 flights. A pack works with or without a plan. Pack flights never run out. With no plan, a pack turns Steward on for this phone.</p>
     <p><strong>New in 1.57:</strong> Animations rest when idle. The glow on a flight line breathes 3 times, then stops. Loading marks pause when the app is hidden. This saves battery. More apps is one row in Settings. It opens the list on its own page.</p>
     <p><strong>New in 1.58:</strong> Nothing shows through the buttons at the bottom of the screen. Icons stay readable in dark mode on every phone.</p>
+    <p><strong>New in 1.62:</strong> A pack for one flight, Just one flight, sits next to the packs of 3, 5 and 10. It suits a single trip. The row shows once Google Play lists it for your account.</p>
     <dl class="rows plate">
       <div><dt>Needs a fix</dt><dd>This shows only when Android holds something back. Each item has a Fix button: Notifications, Live updates on the lock screen (Android 16 and newer) and Exact timing (Android 12 and newer). When all is on, the list starts with Look.</dd></div>
       <div><dt>Look</dt><dd>Pick Match the phone, Dark or Light. Dark is a calm graphite, with blue for what you can tap.</dd></div>
@@ -219,7 +220,7 @@ page("guide.html", "Guide", "How to use Steward: Flights, how to add a flight, t
     </dl>
     <p style="margin-top:12px">Prices are the listed ones in US dollars. Before you pay, Google Play shows your own price. New subscribers get 3 days free, one trial for each Google account. After the trial, the subscription starts unless you cancel in Google Play before the trial ends.</p>
     <p>A flight counts when you follow it. A connection on the same trip is free. This is a flight that leaves from where your last one landed, within 24 hours. A flight that another of your phones already follows is also free. If you remove a flight within an hour, Steward gives it back. The count starts again on the 1st.</p>
-    <p>Flight packs are one time buys in Google Play: 3 flights for 1.99, 5 flights for 2.69 and 10 flights for 4.99, or the price that Google Play shows in your country. You can buy a pack with or without a plan. Pack flights never run out. Without a plan, a pack turns Steward on for this phone with every feature. Each flight that you add uses one pack flight. With a plan, Steward uses the flights of the month first, then pack flights. When pack flights are used up, Steward watches the flights that you already added until they land. It stops at most 2 days after the last one leaves. Then your trips stay in the app as a read only list. If a subscription ends and no pack flights are left, your trips also stay as a read only list.</p>
+    <p>Flight packs are one time buys in Google Play: 1 flight for 1.49, 3 flights for 1.99, 5 flights for 2.69 and 10 flights for 4.99, or the price that Google Play shows in your country. You can buy a pack with or without a plan. Pack flights never run out. Without a plan, a pack turns Steward on for this phone with every feature. Each flight that you add uses one pack flight. With a plan, Steward uses the flights of the month first, then pack flights. When pack flights are used up, Steward watches the flights that you already added until they land. It stops at most 2 days after the last one leaves. Then your trips stay in the app as a read only list. If a subscription ends and no pack flights are left, your trips also stay as a read only list.</p>
 
     <h2>Privacy</h2>
     <p>Steward has no ads, no tracking, no analytics and no sign in. To watch a flight, Steward sends its server the flight number, the day and the seat you added. It also sends a push token, so that alerts can reach your phone.</p>
@@ -284,6 +285,9 @@ page("cookbook.html", "Cookbook", "Short Steward recipes: add a flight, read a b
 
     <h2>Start your subscription</h2>
     <ol><li>Open Settings, Your plan. Tap Start your subscription.</li><li>Pick Steward, Pro or Unlimited, then pick Monthly or Yearly.</li><li>Tap Try 3 days free. Google Play shows the price before you pay.</li></ol>
+
+    <h2>Buy a flight pack</h2>
+    <ol><li>Open Settings, Your plan. Tap Flight packs. The page opens on Pay once.</li><li>Pick Just one flight, or a pack of 3, 5 or 10 flights. Just one flight shows only when Google Play lists it for your account.</li><li>Pay in Google Play. Google Play shows the price before you pay. The flights are added at once and never run out.</li></ol>
 
     <h2>Change your plan</h2>
     <ol><li>Open Settings, Your plan. Tap your plan (Change).</li><li>Pick the plan and the period, then tap Switch to.</li></ol>
@@ -358,7 +362,7 @@ page("runbook.html", "Runbook", "When something in Steward goes wrong: alerts th
 
     <h2>It says this month's flights are used</h2>
     <p>Steward follows 10 new flights a month. Pro follows 30. Unlimited has no count. Connections on the same trip are free. Flights that another of your phones already follows are also free.</p>
-    <ol><li>Tap Flight packs and buy 3, 5 or 10 flights. Pack flights never run out.</li><li>Or tap See plans and move up a plan.</li><li>Or wait for the 1st, when the count starts again. Steward already gave back a flight that you removed within an hour.</li></ol>
+    <ol><li>Tap Flight packs and buy 1, 3, 5 or 10 flights. Pack flights never run out.</li><li>Or tap See plans and move up a plan.</li><li>Or wait for the 1st, when the count starts again. Steward already gave back a flight that you removed within an hour.</li></ol>
 
     <h2>The subscription will not start</h2>
     <p>Google Play is not set up on this phone, Google Play is not reachable, or the phone is offline.</p>
@@ -412,7 +416,7 @@ page("faq.html", "Questions", "Answers to common questions about Steward: the su
     <p>A connection on the same trip is free. This is a flight that leaves from the airport where your last one landed, within 24 hours. It does not fly back to where that one left from. A flight that another of your phones already follows is also free. If you remove a flight within an hour, Steward gives it back. The count starts again on the 1st of each month.</p>
 
     <h2>What if I run out in a busy month?</h2>
-    <p>Buy a flight pack: 3 flights for 1.99, 5 for 2.69 or 10 for 4.99. Steward uses pack flights only after the flights of the month. They never run out. Or move up a plan.</p>
+    <p>Buy a flight pack: 1 flight for 1.49, 3 for 1.99, 5 for 2.69 or 10 for 4.99. Steward uses pack flights only after the flights of the month. They never run out. Or move up a plan.</p>
 
     <h2>Can I use Steward with flight packs and no plan?</h2>
     <p>Yes. A pack turns Steward on for this phone with every feature. Each flight that you add uses one pack flight. When they are used up, Steward watches the flights that you already added until they land. Then your trips stay as a read only list. Pack flights belong to the phone. A reinstall on the same phone keeps them. A new phone does not get them. Write to support@zanoski.com for help. If this phone buys a plan, its pack flights move onto the plan. If the plan ends for good, they move back to the phone.</p>
