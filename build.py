@@ -10,6 +10,8 @@ from pathlib import Path
 D = Path(__file__).parent / "docs"
 REPO = "https://github.com/Zanoshky/steward-app"
 PLAY = "https://play.google.com/store/apps/details?id=com.zanoshky.steward"
+SITE = "https://zanoshky.github.io/steward-app/"
+HOME_TITLE = "Steward: live flight tracker for Android"
 MAIL = "support@zanoski.com"
 SUBS = "https://play.google.com/store/account/subscriptions"
 NAV = [("index.html", "Home"), ("guide.html", "Guide"), ("cookbook.html", "Cookbook"), ("runbook.html", "Runbook"), ("faq.html", "Questions"), ("report.html", "Report a bug")]
@@ -19,10 +21,23 @@ CSS = re.sub(r"/\*.*?\*/", "", CSS, flags=re.S)
 CSS = re.sub(r"\s*\n\s*", "\n", CSS).strip()
 
 
+PAGES = []
+
+
 def page(name, title, desc, body):
     for bad in ("\u2014", "\u2013", " - "):
         if bad in body or bad in desc:
             raise SystemExit(f"{name}: dash {bad!r} in copy")
+    url = SITE if name == "index.html" else SITE + name
+    PAGES.append(url)
+    full_title = HOME_TITLE if name == "index.html" else f"{title} · Steward user guide"
+    ld = ""
+    if name == "index.html":
+        ld = ('<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication",'
+              '"name":"Steward: Live Flight Tracker","operatingSystem":"Android 10 or later","applicationCategory":"TravelApplication",'
+              f'"description":"{desc}","url":"{PLAY}",'
+              '"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","description":"Free to install. Steward needs a monthly or yearly plan or a flight pack, bought in the app."},'
+              '"publisher":{"@type":"Person","name":"Marko Zanoški","url":"https://zanoski.com"}}</script>\n')
     nav = "".join(f'<a class="hide-s" href="{h}"{" aria-current=\"page\"" if h == name else ""}>{t}</a>' for h, t in NAV)
     foot = "".join(f'<a href="{h}"{" aria-current=\"page\"" if h == name else ""}>{t}</a>' for h, t in
                    [("index.html", "Home"), ("guide.html", "Guide"), ("faq.html", "Questions"), ("report.html", "Report a bug"),
@@ -32,12 +47,16 @@ def page(name, title, desc, body):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{title} · Steward user guide</title>
+<title>{full_title}</title>
 <meta name="description" content="{desc}">
+<link rel="canonical" href="{url}">
 <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<meta property="og:title" content="{title} · Steward user guide">
+<meta property="og:title" content="{full_title}">
 <meta property="og:description" content="{desc}">
+<meta property="og:url" content="{url}">
+<meta property="og:type" content="website">
+{ld}
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/jetbrains-mono-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-regular.woff2" as="font" type="font/woff2" crossorigin>
@@ -70,9 +89,10 @@ def page(name, title, desc, body):
     print(name)
 
 
-page("index.html", "Home", "The user guide for Steward, the flight tracker for Android. It keeps your gate and times live on the lock screen.", f"""
+page("index.html", "Home", "Steward is an Android flight tracker. It keeps your gate and times live on the lock screen. Android 10 and up, plans from 4.99 a month.", f"""
     <p class="lbl">User guide</p>
     <h1>Steward</h1>
+    <p><strong>Steward: Live Flight Tracker is an Android app for people who fly.</strong> It runs on Android 10 and up. It is free to install. You then pay for the flights you follow, with a monthly or yearly plan from 4.99 a month, or with a flight pack that you buy once. New subscribers get 3 days free from Google Play. It has no ads, no sign in and no tracking. <a href="{PLAY}">Get it on Google Play</a>.</p>
     <p class="lede">Your flight, live on the lock screen. Steward finds your trips and keeps the gate and the times on your lock screen. It tells you the moment something changes. Then you can stop checking the airline app.</p>
     <p>Steward is for flights only. It has no ads, no tracking and no sign in. You need a subscription or a flight pack to use it. Every plan starts with 3 days free from Google Play. The <a href="cookbook.html">cookbook</a> has short recipes. The <a href="runbook.html">runbook</a> has fixes.</p>
     <div class="keys">
@@ -517,3 +537,6 @@ for _n in ("privacy", "terms", "delete"):
 {_b}
     </div>
 """)
+
+(D / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                               + "".join(f"  <url><loc>{u}</loc></url>\n" for u in PAGES) + "</urlset>\n")
