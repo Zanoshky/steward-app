@@ -211,6 +211,7 @@ page("guide.html", "Guide", "How to use Steward: Flights, how to add a flight, t
     <p><strong>New in 1.58:</strong> Nothing shows through the buttons at the bottom of the screen. Icons stay readable in dark mode on every phone.</p>
     <p><strong>New in 1.62:</strong> A pack for one flight, Just one flight, sits next to the packs of 3, 5 and 10. It suits a single trip. The row shows once Google Play lists it for your account.</p>
     <p><strong>New in 1.64:</strong> A rare crash is fixed. It could happen when you left the app while a sheet or the date picker in Add a trip was open or closing.</p>
+    <p><strong>New in 1.77 (2026-12-31):</strong> Check screens is now a key with an arrow, so you see that you can tap it. If the page of the airport shows your gate, Steward reads it and shows it large under the page. When you go back, the gate is on the main card, with the time it was read. Not every airport shows its gates online. Some do not allow an app to read their page. Then Steward only opens the page.</p>
     <p><strong>New in 1.76 (2026-12-30):</strong> Some airports give no gate in the flight data. Then the gate row says Check screens. Tap it, and the live board of the airport opens inside Steward. Steward looks for your flight number there and marks it, if the page lists it. Steward now also asks many airports directly for the gate, the belt and the plane. A new gate stands out in white.</p>
     <p><strong>New in 1.73 (2026-12-29):</strong> In the light look, the main card follows your accent colour. Before, it was blue with every accent. The weather where you land has a card of its own. The temperature is the title of that card.</p>
     <p><strong>New in 1.71 (2026-12-25):</strong> This is everything since 1.64. Steward has a new light look in clear blue and white. Done is blue everywhere. Look is a drawer with a picture of each look: Follow the phone, Light, Dark and Black. The accent colours are under them. Settings looks like our other apps. Each row has a title and one short line. Questions open with a tap, with simple switches below. A new page, How Steward works, shows in a moving picture how an alert reaches you. In Help, Self check shows if notifications, battery, server updates, push messages and alarms are fine. Share debug bundle makes one file for a bug report, with nothing private in it. Credits in About are bullets. A plan that you own shows its name and Unlocked. Thank you. In Add a trip, Follow flight stays off until the flight number reads right, and says what is missing. Not now on the alerts question closes it. If the server is busy, your plan no longer shows as ended. A flight that you stopped following stays removed. On a second phone, Plans does not guess if you have the monthly or the yearly plan, and Manage subscription opens Google Play.</p>
@@ -304,6 +305,9 @@ page("cookbook.html", "Cookbook", "Short Steward recipes: add a flight, read a b
 
     <h2>Keep flights in your calendar</h2>
     <ol><li>Open Settings. Under What do the calendar switches do?, turn on Add to my calendar and allow the calendar.</li><li>Steward writes each flight with its latest times, terminal and gate. If you turn it off, Steward removes every event that it wrote.</li></ol>
+
+    <h2>Find a gate that is missing</h2>
+    <ol><li>On the main card, tap Check screens in the gate row. The page of the airport opens inside Steward.</li><li>Wait a few seconds. If the page shows your gate, Steward shows it large under the page.</li><li>Tap Back. The gate is on the main card now.</li><li>If Steward finds no gate, look for your flight on the page, or on the screens at the airport.</li></ol>
 
     <h2>Bring back the live update</h2>
     <ol><li>Open the flight.</li><li>Tap Show the live update again.</li></ol>
@@ -474,7 +478,7 @@ page("faq.html", "Questions", "Answers to common questions about Steward: the su
     <p>It comes from how the same flight number did over the last 90 days. It is a guide, not a promise. The time of the airline always wins.</p>
 
     <h2>Why is the gate empty?</h2>
-    <p>The airport has not given it yet. Steward says Gate soon. It tells you the moment the airport gives the gate.</p>
+    <p>The airport has not given it yet. Steward says Gate soon. It tells you the moment the airport gives the gate. Close to departure, the row can say Check screens. Tap it to open the page of the airport. If the page shows your gate, Steward reads it for you, where the airport allows it.</p>
 
     <h2>Are boarding and door times exact?</h2>
     <p>No. The times for boarding and doors are our estimate. The time of the airline always wins.</p>
